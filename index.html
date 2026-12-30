@@ -386,30 +386,34 @@
     }
     .modules__grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
-      gap: 10px;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 12px;
       margin-bottom: 32px;
     }
     .mod-card {
       background: #fff;
       border: 1.5px solid #fed7aa;
-      border-radius: 12px;
-      padding: 16px 10px;
+      border-radius: 14px;
+      overflow: hidden;
       text-align: center;
       font-size: 0.8rem;
       font-weight: 700;
       color: #333;
       transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
     }
-    .mod-card:hover { border-color: #f97316; transform: translateY(-2px); box-shadow: 0 4px 14px rgba(249,115,22,0.12); }
-    .mod-card__icon {
-      width: 36px; height: 36px;
-      background: #fff7ed;
-      border-radius: 8px;
-      display: flex; align-items: center; justify-content: center;
-      margin: 0 auto 8px;
+    .mod-card:hover { border-color: #f97316; transform: translateY(-3px); box-shadow: 0 6px 20px rgba(249,115,22,0.15); }
+    .mod-card__img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      display: block;
     }
-    .mod-card__icon svg { width: 18px; height: 18px; fill: #ea580c; }
+    .mod-card__label {
+      padding: 8px 6px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #333;
+    }
 
     /* ── Scarcity ── */
     .scarcity {
@@ -887,23 +891,23 @@
       <p class="section-sub">17 temas diferentes — semanas de atividades prontas para imprimir.</p>
 
       <div class="modules__grid">
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M5 4v3h5.5v12h3V7H19V4z"/></svg></div>Vogais</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M18 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V4a2 2 0 00-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/></svg></div>Alfabeto</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg></div>Qual a Letra?</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M7 14c-1.66 0-3 1.34-3 3 0 1.31-1.16 2-2 2 .92 1.22 2.49 2 4 2 2.21 0 4-1.79 4-4 0-1.66-1.34-3-3-3zm13.71-9.37l-1.34-1.34a1 1 0 00-1.41 0L9 12.25 11.75 15l8.96-8.96a1 1 0 000-1.41z"/></svg></div>Vamos Colorir</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1 1 0 000-1.41l-2.34-2.34a1 1 0 00-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg></div>Alfabeto Traçado</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M18 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V4a2 2 0 00-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/></svg></div>Livro Colorir</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg></div>Formas</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M7 14c-1.66 0-3 1.34-3 3 0 1.31-1.16 2-2 2 .92 1.22 2.49 2 4 2 2.21 0 4-1.79 4-4 0-1.66-1.34-3-3-3zm13.71-9.37l-1.34-1.34a1 1 0 00-1.41 0L9 12.25 11.75 15l8.96-8.96a1 1 0 000-1.41z"/></svg></div>Frutas Colorir</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M12.87 15.07l-2.54-2.51.03-.03A17.52 17.52 0 0014.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg></div>Tesoura</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.5 6.5 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></div>Labirintos</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg></div>Colorindo Nº</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M5 4v3h5.5v12h3V7H19V4z"/></svg></div>Números 1–20</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg></div>Matemática</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M18 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V4a2 2 0 00-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/></svg></div>Peq. Leituras</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M20 7h-1V5a3 3 0 00-3-3H8a3 3 0 00-3 3v2H4a2 2 0 00-2 2v9a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2zM7 5a1 1 0 011-1h8a1 1 0 011 1v2H7V5z"/></svg></div>Cx. Dobráveis</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M21 3H3a2 2 0 00-2 2v14a2 2 0 002 2h18a2 2 0 002-2V5a2 2 0 00-2-2zm0 16H3V5h18v14z"/></svg></div>Pôster Sala</div>
-        <div class="mod-card"><div class="mod-card__icon"><svg viewBox="0 0 24 24"><path d="M7 14c-1.66 0-3 1.34-3 3 0 1.31-1.16 2-2 2 .92 1.22 2.49 2 4 2 2.21 0 4-1.79 4-4 0-1.66-1.34-3-3-3zm13.71-9.37l-1.34-1.34a1 1 0 00-1.41 0L9 12.25 11.75 15l8.96-8.96a1 1 0 000-1.41z"/></svg></div>100 Colorir</div>
+        <div class="mod-card"><img class="mod-card__img" src="img/02.BFk4gCCV_1fDGlA.webp" alt="Vogais"/><div class="mod-card__label">Vogais</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/04.D5BQ5I0y_2uKcsV.webp" alt="Alfabeto"/><div class="mod-card__label">Alfabeto</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/05.EWErkJav_Zz30db.webp" alt="Qual a Letra?"/><div class="mod-card__label">Qual a Letra?</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/05.EWErkJav_Zz30db (1).webp" alt="Vamos Colorir"/><div class="mod-card__label">Vamos Colorir</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/06.BqA5bsdj_AQIuW.webp" alt="Alfabeto Traçado"/><div class="mod-card__label">Alfabeto Traçado</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/07.CebiMnxe_Z1csHcA.webp" alt="Livro Colorir"/><div class="mod-card__label">Livro Colorir</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/08.C-lhaFKr_Zfz5mF.webp" alt="Formas"/><div class="mod-card__label">Formas</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/09.rvJpNPH5_2ugHj6.webp" alt="Frutas Colorir"/><div class="mod-card__label">Frutas Colorir</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/12.hsOu5R1b_12Tjar.webp" alt="Tesoura"/><div class="mod-card__label">Tesoura</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/13.rGH-NPiA_Zpsb8G.webp" alt="Labirintos"/><div class="mod-card__label">Labirintos</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/14.DWSAZSyp_Z1QQopQ.webp" alt="Colorindo Números"/><div class="mod-card__label">Colorindo Nº</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/16.BUzHYfxR_Z16FAuh.webp" alt="Números 1-20"/><div class="mod-card__label">Números 1–20</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/18._bvUkMjZ_1xABuS.webp" alt="Matemática"/><div class="mod-card__label">Matemática</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/19.BRLRMr_y_Z1IM5Ny.webp" alt="Pequenas Leituras"/><div class="mod-card__label">Peq. Leituras</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/21.BC3Q0F_G_Z1BXMny.webp" alt="Caixas Dobráveis"/><div class="mod-card__label">Cx. Dobráveis</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/22.ecPXcnz9_Z2qvaiR.webp" alt="Pôster Sala"/><div class="mod-card__label">Pôster Sala</div></div>
+        <div class="mod-card"><img class="mod-card__img" src="img/23.DEyEJs0y_24ByjW.webp" alt="100 Colorir"/><div class="mod-card__label">100 Colorir</div></div>
       </div>
 
       <a href="https://pay.kiwify.com.br/ZrDJOXg" class="btn btn--orange">
