@@ -384,13 +384,20 @@
       border-top: 1px solid #fed7aa;
       border-bottom: 1px solid #fed7aa;
     }
-    .modules__grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-      gap: 12px;
-      margin-bottom: 32px;
+    /* ── Carrossel ── */
+    .carousel-wrap {
+      position: relative;
+      margin-bottom: 36px;
+      overflow: hidden;
+    }
+    .carousel-track {
+      display: flex;
+      gap: 14px;
+      transition: transform 0.5s cubic-bezier(0.4,0,0.2,1);
+      will-change: transform;
     }
     .mod-card {
+      flex: 0 0 200px;
       background: #fff;
       border: 1.5px solid #fed7aa;
       border-radius: 14px;
@@ -399,21 +406,42 @@
       font-size: 0.8rem;
       font-weight: 700;
       color: #333;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
       transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+      cursor: grab;
     }
-    .mod-card:hover { border-color: #f97316; transform: translateY(-3px); box-shadow: 0 6px 20px rgba(249,115,22,0.15); }
+    .mod-card:hover { border-color: #f97316; transform: translateY(-3px); box-shadow: 0 8px 24px rgba(249,115,22,0.15); }
     .mod-card__img {
       width: 100%;
       aspect-ratio: 4/3;
       object-fit: cover;
       display: block;
+      pointer-events: none;
     }
     .mod-card__label {
-      padding: 8px 6px;
+      padding: 9px 8px;
       font-size: 0.78rem;
       font-weight: 800;
       color: #333;
     }
+    /* Dots */
+    .carousel-dots {
+      display: flex;
+      justify-content: center;
+      gap: 7px;
+      margin-top: 18px;
+      margin-bottom: 8px;
+    }
+    .carousel-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: #fed7aa;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .carousel-dot.active { background: #ea580c; transform: scale(1.3); }
 
     /* ── Scarcity ── */
     .scarcity {
@@ -890,25 +918,28 @@
       <h2 class="section-title" style="margin-top:14px;">Tudo que a criança precisa <span>nas férias</span></h2>
       <p class="section-sub">17 temas diferentes — semanas de atividades prontas para imprimir.</p>
 
-      <div class="modules__grid">
-        <div class="mod-card"><img class="mod-card__img" src="img/02.BFk4gCCV_1fDGlA.webp" alt="Vogais"/><div class="mod-card__label">Vogais</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/04.D5BQ5I0y_2uKcsV.webp" alt="Alfabeto"/><div class="mod-card__label">Alfabeto</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/05.EWErkJav_Zz30db.webp" alt="Qual a Letra?"/><div class="mod-card__label">Qual a Letra?</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/05.EWErkJav_Zz30db (1).webp" alt="Vamos Colorir"/><div class="mod-card__label">Vamos Colorir</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/06.BqA5bsdj_AQIuW.webp" alt="Alfabeto Traçado"/><div class="mod-card__label">Alfabeto Traçado</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/07.CebiMnxe_Z1csHcA.webp" alt="Livro Colorir"/><div class="mod-card__label">Livro Colorir</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/08.C-lhaFKr_Zfz5mF.webp" alt="Formas"/><div class="mod-card__label">Formas</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/09.rvJpNPH5_2ugHj6.webp" alt="Frutas Colorir"/><div class="mod-card__label">Frutas Colorir</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/12.hsOu5R1b_12Tjar.webp" alt="Tesoura"/><div class="mod-card__label">Tesoura</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/13.rGH-NPiA_Zpsb8G.webp" alt="Labirintos"/><div class="mod-card__label">Labirintos</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/14.DWSAZSyp_Z1QQopQ.webp" alt="Colorindo Números"/><div class="mod-card__label">Colorindo Nº</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/16.BUzHYfxR_Z16FAuh.webp" alt="Números 1-20"/><div class="mod-card__label">Números 1–20</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/18._bvUkMjZ_1xABuS.webp" alt="Matemática"/><div class="mod-card__label">Matemática</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/19.BRLRMr_y_Z1IM5Ny.webp" alt="Pequenas Leituras"/><div class="mod-card__label">Peq. Leituras</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/21.BC3Q0F_G_Z1BXMny.webp" alt="Caixas Dobráveis"/><div class="mod-card__label">Cx. Dobráveis</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/22.ecPXcnz9_Z2qvaiR.webp" alt="Pôster Sala"/><div class="mod-card__label">Pôster Sala</div></div>
-        <div class="mod-card"><img class="mod-card__img" src="img/23.DEyEJs0y_24ByjW.webp" alt="100 Colorir"/><div class="mod-card__label">100 Colorir</div></div>
+      <div class="carousel-wrap">
+        <div class="carousel-track" id="carousel-track">
+          <div class="mod-card"><img class="mod-card__img" src="img/02.BFk4gCCV_1fDGlA.webp" alt="Vogais"/><div class="mod-card__label">Vogais</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/04.D5BQ5I0y_2uKcsV.webp" alt="Alfabeto"/><div class="mod-card__label">Alfabeto</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/05.EWErkJav_Zz30db.webp" alt="Qual a Letra?"/><div class="mod-card__label">Qual a Letra?</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/05.EWErkJav_Zz30db (1).webp" alt="Vamos Colorir"/><div class="mod-card__label">Vamos Colorir</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/06.BqA5bsdj_AQIuW.webp" alt="Alfabeto Traçado"/><div class="mod-card__label">Alfabeto Traçado</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/07.CebiMnxe_Z1csHcA.webp" alt="Livro Colorir"/><div class="mod-card__label">Livro Colorir</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/08.C-lhaFKr_Zfz5mF.webp" alt="Formas"/><div class="mod-card__label">Formas</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/09.rvJpNPH5_2ugHj6.webp" alt="Frutas Colorir"/><div class="mod-card__label">Frutas Colorir</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/12.hsOu5R1b_12Tjar.webp" alt="Tesoura"/><div class="mod-card__label">Tesoura</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/13.rGH-NPiA_Zpsb8G.webp" alt="Labirintos"/><div class="mod-card__label">Labirintos</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/14.DWSAZSyp_Z1QQopQ.webp" alt="Colorindo Números"/><div class="mod-card__label">Colorindo Nº</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/16.BUzHYfxR_Z16FAuh.webp" alt="Números 1-20"/><div class="mod-card__label">Números 1–20</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/18._bvUkMjZ_1xABuS.webp" alt="Matemática"/><div class="mod-card__label">Matemática</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/19.BRLRMr_y_Z1IM5Ny.webp" alt="Pequenas Leituras"/><div class="mod-card__label">Peq. Leituras</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/21.BC3Q0F_G_Z1BXMny.webp" alt="Caixas Dobráveis"/><div class="mod-card__label">Cx. Dobráveis</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/22.ecPXcnz9_Z2qvaiR.webp" alt="Pôster Sala"/><div class="mod-card__label">Pôster Sala</div></div>
+          <div class="mod-card"><img class="mod-card__img" src="img/23.DEyEJs0y_24ByjW.webp" alt="100 Colorir"/><div class="mod-card__label">100 Colorir</div></div>
+        </div>
       </div>
+      <div class="carousel-dots" id="carousel-dots"></div>
 
       <a href="https://pay.kiwify.com.br/ZrDJOXg" class="btn btn--orange">
         <svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
@@ -1167,7 +1198,105 @@
       tick();
     })();
 
-    // Estoque decrescente
+    // ── Carrossel automático ──
+    (function () {
+      const track = document.getElementById('carousel-track');
+      const dotsWrap = document.getElementById('carousel-dots');
+      const cards = Array.from(track.children);
+      const total = cards.length;
+      const cardW = 200 + 14; // largura + gap
+      let current = 0;
+      let autoTimer;
+      let isDragging = false;
+      let dragStartX = 0;
+      let dragStartTranslate = 0;
+
+      // Calcula quantos cards cabem na tela
+      function visible() {
+        return Math.max(1, Math.floor(track.parentElement.offsetWidth / cardW));
+      }
+
+      // Clona cards para loop infinito
+      const clonesBefore = cards.slice(-visible() * 2).map(c => { const cl = c.cloneNode(true); track.prepend(cl); return cl; });
+      const clonesAfter  = cards.slice(0, visible() * 2).map(c => { const cl = c.cloneNode(true); track.append(cl); return cl; });
+      const offset = clonesBefore.length;
+
+      // Dots
+      cards.forEach((_, i) => {
+        const dot = document.createElement('button');
+        dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+        dot.addEventListener('click', () => goTo(i));
+        dotsWrap.appendChild(dot);
+      });
+
+      function updateDots() {
+        dotsWrap.querySelectorAll('.carousel-dot').forEach((d, i) => d.classList.toggle('active', i === current));
+      }
+
+      function getTranslate() { return -((current + offset) * cardW); }
+
+      function applyTranslate(x, animated) {
+        track.style.transition = animated ? 'transform 0.5s cubic-bezier(0.4,0,0.2,1)' : 'none';
+        track.style.transform = `translateX(${x}px)`;
+      }
+
+      function goTo(idx, animated = true) {
+        current = ((idx % total) + total) % total;
+        applyTranslate(getTranslate(), animated);
+        updateDots();
+      }
+
+      // Posição inicial sem animação
+      applyTranslate(getTranslate(), false);
+
+      // Loop infinito após transição
+      track.addEventListener('transitionend', () => {
+        const allCards = Array.from(track.children);
+        const realIdx = current + offset;
+        if (realIdx >= total + offset) { current = 0; applyTranslate(getTranslate(), false); }
+        if (realIdx < offset)           { current = total - 1; applyTranslate(getTranslate(), false); }
+      });
+
+      function next() { goTo(current + 1); }
+
+      function startAuto() { autoTimer = setInterval(next, 2800); }
+      function stopAuto()  { clearInterval(autoTimer); }
+
+      startAuto();
+      track.parentElement.addEventListener('mouseenter', stopAuto);
+      track.parentElement.addEventListener('mouseleave', startAuto);
+      track.parentElement.addEventListener('touchstart', stopAuto, { passive: true });
+      track.parentElement.addEventListener('touchend',   startAuto);
+
+      // Drag / swipe
+      function onDragStart(x) {
+        isDragging = true;
+        dragStartX = x;
+        const mat = new DOMMatrix(getComputedStyle(track).transform);
+        dragStartTranslate = mat.m41;
+        track.style.transition = 'none';
+        stopAuto();
+      }
+      function onDragMove(x) {
+        if (!isDragging) return;
+        track.style.transform = `translateX(${dragStartTranslate + (x - dragStartX)}px)`;
+      }
+      function onDragEnd(x) {
+        if (!isDragging) return;
+        isDragging = false;
+        const diff = x - dragStartX;
+        if (diff < -40) goTo(current + 1);
+        else if (diff > 40) goTo(current - 1);
+        else goTo(current);
+        startAuto();
+      }
+      track.addEventListener('mousedown',  e => onDragStart(e.clientX));
+      window.addEventListener('mousemove', e => onDragMove(e.clientX));
+      window.addEventListener('mouseup',   e => onDragEnd(e.clientX));
+      track.addEventListener('touchstart', e => onDragStart(e.touches[0].clientX), { passive: true });
+      track.addEventListener('touchmove',  e => onDragMove(e.touches[0].clientX),  { passive: true });
+      track.addEventListener('touchend',   e => onDragEnd(e.changedTouches[0].clientX));
+    })();
     (function () {
       const KEY = 'ferias_stock';
       let stock = parseInt(sessionStorage.getItem(KEY) || '37');
