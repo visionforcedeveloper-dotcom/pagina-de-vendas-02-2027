@@ -3,118 +3,205 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kids Maternal – Apostila com 763 Atividades</title>
+  <title>BLACK FRIDAY – Kids Maternal | 763 Atividades</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Nunito', sans-serif;
-      background: #fff;
-      color: #222;
-      line-height: 1.6;
-    }
+    body { font-family: 'Nunito', sans-serif; background: #0a0a0a; color: #f0f0f0; line-height: 1.6; }
 
-    /* ── Utility ── */
     .container { width: 92%; max-width: 720px; margin: 0 auto; }
     .text-center { text-align: center; }
 
-    /* ── Top security bar ── */
-    .security-bar {
-      background: #1a1a1a;
+    /* ── Barra piscante topo ── */
+    .flash-bar {
+      background: #ff0000;
       color: #fff;
       text-align: center;
-      padding: 10px 16px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.03em;
+      padding: 11px 16px;
+      font-size: 0.85rem;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      animation: flash-bg 1.2s infinite;
     }
-    .security-bar span { margin-right: 6px; }
+    @keyframes flash-bg {
+      0%,100% { background: #cc0000; }
+      50%      { background: #ff2222; }
+    }
+
+    /* ── Countdown bar ── */
+    .cd-bar {
+      background: #111;
+      border-bottom: 2px solid #ff3300;
+      padding: 14px 16px;
+      text-align: center;
+    }
+    .cd-bar__label {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: #ff4400;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+    .cd-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .cd-unit {
+      background: #1a1a1a;
+      border: 2px solid #ff3300;
+      border-radius: 8px;
+      padding: 8px 14px;
+      text-align: center;
+      min-width: 58px;
+    }
+    .cd-unit__num {
+      display: block;
+      font-size: 2rem;
+      font-weight: 900;
+      color: #ff4400;
+      line-height: 1;
+    }
+    .cd-unit__label {
+      font-size: 0.6rem;
+      color: #888;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .cd-sep { font-size: 1.8rem; font-weight: 900; color: #ff3300; }
+
+    /* ── Stock bar ── */
+    .stock-bar {
+      background: #111;
+      padding: 10px 16px;
+      text-align: center;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #ffaa00;
+      border-bottom: 1px solid #222;
+    }
+    .stock-bar span { color: #ff4400; }
 
     /* ── Hero ── */
     .hero {
-      background: linear-gradient(180deg, #fff8f0 0%, #fff 100%);
-      padding: 48px 0 40px;
+      background: linear-gradient(180deg, #0a0a0a 0%, #111 100%);
+      padding: 52px 0 44px;
       text-align: center;
-      border-bottom: 1px solid #f0e0d0;
+      border-bottom: 1px solid #222;
+      position: relative;
+      overflow: hidden;
     }
-    .hero__age-badge {
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -60px; left: 50%; transform: translateX(-50%);
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(255,50,0,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero__bf-badge {
       display: inline-block;
-      background: #ff6b35;
+      background: #ff3300;
       color: #fff;
-      font-size: 0.8rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
+      font-size: 0.75rem;
+      font-weight: 900;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
-      padding: 5px 16px;
-      border-radius: 20px;
-      margin-bottom: 18px;
+      padding: 5px 18px;
+      border-radius: 4px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 20px rgba(255,51,0,0.5);
     }
     .hero__title {
-      font-size: clamp(1.5rem, 5vw, 2.4rem);
+      font-size: clamp(1.6rem, 5.5vw, 2.8rem);
       font-weight: 900;
-      line-height: 1.25;
-      color: #1a1a1a;
-      margin-bottom: 12px;
-      max-width: 600px;
+      line-height: 1.2;
+      color: #fff;
+      margin-bottom: 14px;
+      max-width: 640px;
       margin-left: auto;
       margin-right: auto;
     }
-    .hero__title .highlight { color: #ff6b35; }
+    .hero__title .red { color: #ff4400; }
+    .hero__title .yellow { color: #ffcc00; }
     .hero__subtitle {
-      font-size: 1rem;
-      color: #666;
+      font-size: 1.05rem;
+      color: #aaa;
       margin-bottom: 28px;
       max-width: 500px;
       margin-left: auto;
       margin-right: auto;
     }
 
-    /* Product mockup */
+    /* Mockup */
     .hero__mockup {
       width: 100%;
-      max-width: 340px;
+      max-width: 300px;
       margin: 0 auto 28px;
       border-radius: 16px;
-      background: linear-gradient(135deg, #ffe0cc 0%, #ffb38a 100%);
+      background: linear-gradient(135deg, #1a0000 0%, #3d0000 50%, #1a0000 100%);
+      border: 2px solid #ff3300;
+      box-shadow: 0 0 40px rgba(255,51,0,0.3), 0 20px 60px rgba(0,0,0,0.6);
       aspect-ratio: 3/4;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       gap: 10px;
-      box-shadow: 0 20px 60px rgba(255,107,53,0.2);
       position: relative;
       overflow: hidden;
     }
-    .hero__mockup::before {
-      content: '';
+    .hero__mockup::after {
+      content: 'BLACK FRIDAY';
       position: absolute;
-      top: -40px; right: -40px;
-      width: 160px; height: 160px;
-      background: rgba(255,255,255,0.15);
-      border-radius: 50%;
-    }
-    .hero__mockup-emoji { font-size: 4rem; }
-    .hero__mockup-title {
-      font-size: 1.3rem;
+      top: 14px; right: -22px;
+      background: #ff3300;
+      color: #fff;
+      font-size: 0.6rem;
       font-weight: 900;
-      color: #7a2500;
-      text-align: center;
-      padding: 0 20px;
+      letter-spacing: 0.08em;
+      padding: 4px 28px;
+      transform: rotate(45deg);
     }
+    .hero__mockup-emoji { font-size: 3.8rem; }
+    .hero__mockup-title { font-size: 1.2rem; font-weight: 900; color: #fff; text-align: center; padding: 0 16px; }
     .hero__mockup-pages {
-      background: rgba(255,255,255,0.4);
+      background: rgba(255,51,0,0.3);
+      border: 1px solid #ff3300;
       border-radius: 20px;
       padding: 4px 14px;
-      font-size: 0.8rem;
-      font-weight: 800;
-      color: #7a2500;
+      font-size: 0.75rem;
+      font-weight: 900;
+      color: #ff9988;
     }
 
-    /* CTA button */
+    /* Price highlight hero */
+    .hero__price-teaser {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      background: #1a1a1a;
+      border: 2px solid #ff3300;
+      border-radius: 12px;
+      padding: 12px 24px;
+      margin-bottom: 28px;
+    }
+    .hero__price-old { font-size: 1rem; color: #666; text-decoration: line-through; }
+    .hero__price-new { font-size: 2rem; font-weight: 900; color: #ff4400; }
+    .hero__price-off {
+      background: #ff3300;
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 900;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    /* Buttons */
     .btn {
       display: inline-block;
       text-decoration: none;
@@ -122,351 +209,394 @@
       cursor: pointer;
       font-family: 'Nunito', sans-serif;
       font-weight: 900;
-      border-radius: 50px;
+      border-radius: 8px;
       transition: transform 0.15s, filter 0.15s, box-shadow 0.15s;
     }
-    .btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
+    .btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
     .btn:active { transform: translateY(0); }
-    .btn--main {
-      background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+
+    .btn--fire {
+      background: linear-gradient(135deg, #ff6600 0%, #cc2200 100%);
       color: #fff;
       font-size: 1.15rem;
-      padding: 18px 44px;
-      box-shadow: 0 8px 30px rgba(39,174,96,0.4);
-      letter-spacing: 0.02em;
-      width: 100%;
-      max-width: 400px;
-      text-align: center;
-      display: block;
-      margin: 0 auto;
-    }
-    .btn--orange {
-      background: linear-gradient(135deg, #ff6b35 0%, #e85520 100%);
-      color: #fff;
-      font-size: 1.1rem;
-      padding: 16px 40px;
-      box-shadow: 0 8px 25px rgba(232,85,32,0.35);
+      padding: 20px 44px;
+      box-shadow: 0 8px 30px rgba(255,51,0,0.5);
       display: block;
       width: 100%;
-      max-width: 400px;
+      max-width: 440px;
       margin: 0 auto;
       text-align: center;
+      letter-spacing: 0.03em;
+      animation: btn-pulse 2s infinite;
     }
-    .hero__email-note {
-      margin-top: 10px;
-      font-size: 0.78rem;
-      color: #999;
+    @keyframes btn-pulse {
+      0%,100% { box-shadow: 0 8px 30px rgba(255,51,0,0.5); }
+      50%      { box-shadow: 0 8px 50px rgba(255,51,0,0.8); }
+    }
+    .btn--green {
+      background: linear-gradient(135deg, #00cc55 0%, #009933 100%);
+      color: #fff;
+      font-size: 1.15rem;
+      padding: 20px 44px;
+      box-shadow: 0 8px 30px rgba(0,200,80,0.4);
+      display: block;
+      width: 100%;
+      max-width: 440px;
+      margin: 0 auto;
       text-align: center;
+      letter-spacing: 0.03em;
+      animation: btn-pulse-green 2s infinite;
     }
+    @keyframes btn-pulse-green {
+      0%,100% { box-shadow: 0 8px 30px rgba(0,200,80,0.4); }
+      50%      { box-shadow: 0 8px 50px rgba(0,200,80,0.7); }
+    }
+    .btn__note { font-size: 0.75rem; color: #666; text-align: center; margin-top: 8px; }
 
-    /* ── Age strip ── */
-    .age-strip {
-      background: #ff6b35;
+    /* ── Urgency strip ── */
+    .urgency-strip {
+      background: #ff3300;
       color: #fff;
       text-align: center;
-      padding: 14px 16px;
-      font-size: 1rem;
-      font-weight: 800;
+      padding: 13px 16px;
+      font-size: 0.88rem;
+      font-weight: 900;
+      letter-spacing: 0.03em;
     }
 
-    /* ── Sample section ── */
-    .samples {
-      padding: 48px 0;
-      background: #fff;
-      text-align: center;
+    /* ── Pain section ── */
+    .pain {
+      background: #0f0f0f;
+      padding: 52px 0;
+      border-bottom: 1px solid #1a1a1a;
     }
-    .samples__label {
-      display: inline-block;
-      background: #fff3ec;
-      border: 2px solid #ff6b35;
-      color: #ff6b35;
-      font-size: 0.78rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      padding: 4px 14px;
-      border-radius: 20px;
-      margin-bottom: 16px;
-    }
-    .samples__title {
+    .pain__title {
       font-size: clamp(1.3rem, 4vw, 1.9rem);
       font-weight: 900;
-      margin-bottom: 10px;
-      color: #1a1a1a;
+      color: #fff;
+      margin-bottom: 24px;
+      text-align: center;
     }
-    .samples__desc {
-      font-size: 0.95rem;
-      color: #666;
-      max-width: 540px;
+    .pain__title span { color: #ff4400; }
+    .pain__list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 560px;
       margin: 0 auto 32px;
     }
-    .samples__grid {
+    .pain__list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 0.92rem;
+      color: #ccc;
+    }
+
+    /* ── Proof numbers ── */
+    .proof {
+      background: #111;
+      padding: 36px 0;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    .proof__inner {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: clamp(16px, 4vw, 48px);
+      flex-wrap: wrap;
+    }
+    .proof-item { text-align: center; }
+    .proof-item__num {
+      font-size: 1.8rem;
+      font-weight: 900;
+      color: #ff4400;
+      line-height: 1;
+    }
+    .proof-item__label { font-size: 0.72rem; color: #666; margin-top: 2px; }
+    .proof-div { width: 1px; height: 36px; background: #2a2a2a; }
+
+    /* ── What you get ── */
+    .whatget {
+      background: #0a0a0a;
+      padding: 52px 0;
+      text-align: center;
+    }
+    .section-eyebrow {
+      display: inline-block;
+      background: #ff3300;
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 5px 16px;
+      border-radius: 4px;
+      margin-bottom: 16px;
+    }
+    .section-title {
+      font-size: clamp(1.3rem, 4vw, 2rem);
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+    .section-title span { color: #ff4400; }
+    .section-sub {
+      font-size: 0.95rem;
+      color: #777;
+      margin-bottom: 32px;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .modules__grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
       gap: 10px;
       margin-bottom: 32px;
     }
-    .sample-card {
-      background: linear-gradient(135deg, #fff8f4 0%, #ffe8d8 100%);
-      border: 1.5px solid #ffd4b8;
-      border-radius: 12px;
-      padding: 18px 10px;
-      text-align: center;
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: #c0440a;
-      transition: transform 0.15s, box-shadow 0.15s;
-    }
-    .sample-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(255,107,53,0.15); }
-    .sample-card .s-icon { font-size: 1.6rem; display: block; margin-bottom: 6px; }
-
-    /* Download sample */
-    .download-box {
-      background: #f9f9f9;
-      border: 2px dashed #ddd;
-      border-radius: 14px;
-      padding: 22px 20px;
-      text-align: center;
-      max-width: 420px;
-      margin: 0 auto 32px;
-    }
-    .download-box p { font-size: 0.9rem; color: #555; margin-bottom: 12px; font-weight: 700; }
-    .download-box a {
-      color: #ff6b35;
-      font-weight: 800;
-      font-size: 0.9rem;
-      text-decoration: underline;
-    }
-
-    /* ── What you get ── */
-    .whatyouget {
-      background: #fff8f4;
-      padding: 48px 0;
-      text-align: center;
-    }
-    .whatyouget__eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: #ff6b35;
-      color: #fff;
-      font-size: 0.78rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      padding: 5px 14px;
-      border-radius: 20px;
-      margin-bottom: 16px;
-    }
-    .whatyouget__title {
-      font-size: clamp(1.3rem, 4vw, 1.8rem);
-      font-weight: 900;
-      margin-bottom: 28px;
-    }
-    .modules__list {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
-      gap: 10px;
-      margin-bottom: 32px;
-    }
-    .module-pill {
-      background: #fff;
-      border: 1.5px solid #ffd4b8;
+    .mod-card {
+      background: #111;
+      border: 1px solid #2a2a2a;
       border-radius: 10px;
-      padding: 14px 10px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: #333;
+      padding: 16px 10px;
       text-align: center;
-      transition: transform 0.15s, box-shadow 0.15s;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #ccc;
+      transition: border-color 0.2s, transform 0.2s;
     }
-    .module-pill:hover { transform: translateY(-2px); box-shadow: 0 4px 14px rgba(255,107,53,0.12); }
-    .module-pill .m-icon { font-size: 1.5rem; display: block; margin-bottom: 6px; }
+    .mod-card:hover { border-color: #ff3300; transform: translateY(-2px); }
+    .mod-card .ic { font-size: 1.5rem; display: block; margin-bottom: 6px; }
+
+    /* ── Scarcity block ── */
+    .scarcity {
+      background: #110000;
+      border-top: 2px solid #ff3300;
+      border-bottom: 2px solid #ff3300;
+      padding: 32px 0;
+      text-align: center;
+    }
+    .scarcity__title {
+      font-size: clamp(1.1rem, 3.5vw, 1.6rem);
+      font-weight: 900;
+      color: #ff4400;
+      margin-bottom: 10px;
+    }
+    .scarcity__sub { font-size: 0.9rem; color: #ccc; margin-bottom: 20px; }
+    .progress-wrap { max-width: 420px; margin: 0 auto 10px; }
+    .progress-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.75rem;
+      color: #888;
+      margin-bottom: 6px;
+    }
+    .progress-bar {
+      background: #1a1a1a;
+      border-radius: 20px;
+      height: 14px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      border-radius: 20px;
+      background: linear-gradient(90deg, #ff6600, #ff0000);
+      width: 83%;
+      position: relative;
+    }
+    .progress-fill::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.15) 50%, transparent 100%);
+      animation: shimmer 1.5s infinite;
+    }
+    @keyframes shimmer { 0% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+    .progress-note { font-size: 0.75rem; color: #ff4400; font-weight: 800; margin-top: 6px; }
 
     /* ── How it works ── */
     .how {
-      background: #fff;
-      padding: 48px 0;
+      background: #0f0f0f;
+      padding: 52px 0;
       text-align: center;
-    }
-    .how__title {
-      font-size: clamp(1.3rem, 4vw, 1.8rem);
-      font-weight: 900;
-      margin-bottom: 32px;
     }
     .how__steps {
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      gap: 14px;
       max-width: 500px;
-      margin: 0 auto;
+      margin: 32px auto 0;
     }
     .how-step {
       display: flex;
       align-items: flex-start;
       gap: 16px;
       text-align: left;
-      background: #fff8f4;
-      border: 1.5px solid #ffd4b8;
-      border-radius: 14px;
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      border-radius: 12px;
       padding: 18px 20px;
     }
     .how-step__num {
       flex-shrink: 0;
       width: 38px; height: 38px;
-      background: linear-gradient(135deg, #ff6b35, #e85520);
+      background: #ff3300;
       color: #fff;
       border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
       font-weight: 900; font-size: 1rem;
     }
-    .how-step__text h3 { font-size: 0.95rem; font-weight: 800; margin-bottom: 3px; }
-    .how-step__text p { font-size: 0.85rem; color: #666; }
+    .how-step__text h3 { font-size: 0.95rem; font-weight: 800; color: #fff; margin-bottom: 3px; }
+    .how-step__text p { font-size: 0.84rem; color: #777; }
 
-    /* ── Countdown + offer ── */
-    .offer-section {
-      background: linear-gradient(160deg, #1a1a2e 0%, #2d1000 100%);
+    /* ── Offer / Price ── */
+    .offer {
+      background: #000;
+      padding: 60px 0;
+      text-align: center;
+      border-top: 2px solid #ff3300;
+    }
+    .offer__bf-label {
+      display: inline-block;
+      background: #ff3300;
       color: #fff;
-      padding: 56px 0;
-      text-align: center;
-    }
-    .offer-section__timer-label {
-      font-size: 0.85rem;
-      color: #ffb38a;
-      font-weight: 700;
-      margin-bottom: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-    }
-    .timer-row {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 28px;
-    }
-    .timer-unit {
-      background: rgba(255,255,255,0.1);
-      border: 1px solid rgba(255,255,255,0.15);
-      border-radius: 10px;
-      padding: 10px 16px;
-      text-align: center;
-      min-width: 60px;
-    }
-    .timer-unit__num { font-size: 2rem; font-weight: 900; line-height: 1; display: block; }
-    .timer-unit__label { font-size: 0.65rem; color: #aaa; text-transform: uppercase; letter-spacing: 0.06em; }
-    .timer-sep { font-size: 1.8rem; font-weight: 900; color: #ff6b35; }
-
-    .offer-section__title {
-      font-size: clamp(1.4rem, 4vw, 2rem);
+      font-size: 1rem;
       font-weight: 900;
-      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      padding: 8px 24px;
+      border-radius: 4px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 30px rgba(255,51,0,0.6);
     }
-    .offer-section__sub { font-size: 0.9rem; color: #aaa; margin-bottom: 28px; }
+    .offer__title {
+      font-size: clamp(1.4rem, 4.5vw, 2.2rem);
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    .offer__title span { color: #ff4400; }
+    .offer__sub { font-size: 0.9rem; color: #666; margin-bottom: 32px; }
 
     .price-card {
-      background: rgba(255,255,255,0.05);
-      border: 1.5px solid rgba(255,255,255,0.1);
-      border-radius: 20px;
-      padding: 32px 24px;
-      max-width: 380px;
+      background: #0f0f0f;
+      border: 2px solid #ff3300;
+      border-radius: 16px;
+      padding: 36px 24px;
+      max-width: 400px;
       margin: 0 auto 24px;
       position: relative;
-      backdrop-filter: blur(8px);
+      box-shadow: 0 0 40px rgba(255,51,0,0.2);
     }
-    .price-card__badge {
+    .price-card__ribbon {
       position: absolute;
-      top: -14px; left: 50%; transform: translateX(-50%);
-      background: #ff6b35;
+      top: -15px; left: 50%; transform: translateX(-50%);
+      background: #ff3300;
       color: #fff;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 900;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      padding: 4px 16px;
-      border-radius: 20px;
+      padding: 5px 20px;
+      border-radius: 4px;
       white-space: nowrap;
+      box-shadow: 0 4px 14px rgba(255,51,0,0.5);
     }
-    .price-card__original {
-      font-size: 0.95rem;
-      color: #888;
-      text-decoration: line-through;
-      margin-bottom: 4px;
+    .price-card__original { font-size: 1rem; color: #555; text-decoration: line-through; margin-bottom: 2px; }
+    .price-card__off {
+      display: inline-block;
+      background: #ff3300;
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 900;
+      padding: 3px 12px;
+      border-radius: 4px;
+      margin-bottom: 10px;
     }
     .price-card__price {
-      font-size: 3.2rem;
+      font-size: 3.5rem;
       font-weight: 900;
       color: #fff;
       line-height: 1;
       margin-bottom: 4px;
     }
     .price-card__price sup { font-size: 1.3rem; vertical-align: super; }
-    .price-card__installments { font-size: 0.88rem; color: #ccc; margin-bottom: 24px; }
-    .price-card__includes {
+    .price-card__installments { font-size: 0.88rem; color: #777; margin-bottom: 24px; }
+    .price-card__list {
       list-style: none;
       text-align: left;
       display: flex;
       flex-direction: column;
       gap: 8px;
-      margin-bottom: 24px;
+      margin-bottom: 28px;
     }
-    .price-card__includes li {
+    .price-card__list li {
       display: flex;
       align-items: flex-start;
       gap: 10px;
-      font-size: 0.85rem;
-      color: #ddd;
+      font-size: 0.84rem;
+      color: #ccc;
       line-height: 1.4;
     }
-    .price-card__includes .ck { color: #2ecc71; flex-shrink: 0; font-size: 1rem; }
-    .offer-section__note { font-size: 0.78rem; color: #888; margin-top: 12px; }
+    .ck { color: #00cc55; flex-shrink: 0; }
+    .offer__security {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+    .sec-item { font-size: 0.75rem; color: #555; font-weight: 700; display: flex; gap: 5px; align-items: center; }
 
     /* ── Testimonials ── */
     .testimonials {
-      background: #fff8f4;
-      padding: 48px 0;
+      background: #0f0f0f;
+      padding: 52px 0;
       text-align: center;
+      border-top: 1px solid #1a1a1a;
     }
-    .testimonials__title {
-      font-size: clamp(1.3rem, 4vw, 1.8rem);
-      font-weight: 900;
-      margin-bottom: 28px;
-    }
-    .testimonials__grid {
+    .tgrid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 14px;
-      margin-bottom: 32px;
+      margin-top: 32px;
     }
     .tcard {
-      background: #fff;
-      border: 1.5px solid #ffd4b8;
-      border-radius: 14px;
+      background: #111;
+      border: 1px solid #2a2a2a;
+      border-radius: 12px;
       padding: 20px 18px;
       text-align: left;
     }
-    .tcard__stars { color: #f4a623; font-size: 0.95rem; margin-bottom: 8px; }
-    .tcard__text { font-size: 0.85rem; color: #555; line-height: 1.6; margin-bottom: 12px; font-style: italic; }
+    .tcard__stars { color: #ffcc00; font-size: 0.95rem; margin-bottom: 8px; }
+    .tcard__text { font-size: 0.84rem; color: #aaa; line-height: 1.6; margin-bottom: 12px; font-style: italic; }
     .tcard__author { display: flex; align-items: center; gap: 10px; }
-    .tcard__avatar {
+    .tcard__av {
       width: 34px; height: 34px; border-radius: 50%;
-      background: linear-gradient(135deg, #ff6b35, #e85520);
+      background: #ff3300;
       display: flex; align-items: center; justify-content: center;
       color: #fff; font-weight: 900; font-size: 0.8rem; flex-shrink: 0;
     }
-    .tcard__name { font-weight: 800; font-size: 0.82rem; color: #1a1a1a; }
-    .tcard__role { font-size: 0.72rem; color: #999; }
+    .tcard__name { font-weight: 800; font-size: 0.82rem; color: #fff; }
+    .tcard__role { font-size: 0.72rem; color: #666; }
 
     /* ── Guarantee ── */
     .guarantee {
-      background: #fff;
-      padding: 48px 0;
+      background: #000;
+      padding: 52px 0;
+      border-top: 1px solid #1a1a1a;
     }
     .guarantee__box {
-      background: linear-gradient(135deg, #f0fff4, #dcfce7);
-      border: 2px solid #86efac;
-      border-radius: 20px;
+      background: #0d1a0d;
+      border: 2px solid #00aa44;
+      border-radius: 16px;
       padding: 36px 28px;
       display: flex;
       align-items: flex-start;
@@ -475,121 +605,83 @@
       margin: 0 auto;
     }
     .guarantee__icon { font-size: 3.5rem; flex-shrink: 0; }
-    .guarantee__title { font-size: 1.3rem; font-weight: 900; margin-bottom: 10px; color: #14532d; }
-    .guarantee__text { font-size: 0.9rem; color: #166534; line-height: 1.65; }
-    .guarantee__list {
-      list-style: none;
-      margin-top: 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-    .guarantee__list li { font-size: 0.88rem; color: #166534; display: flex; gap: 8px; align-items: flex-start; }
+    .guarantee__title { font-size: 1.3rem; font-weight: 900; color: #00cc55; margin-bottom: 10px; }
+    .guarantee__text { font-size: 0.9rem; color: #aaa; line-height: 1.65; }
+    .guarantee__list { list-style: none; margin-top: 12px; display: flex; flex-direction: column; gap: 6px; }
+    .guarantee__list li { font-size: 0.86rem; color: #aaa; display: flex; gap: 8px; }
 
     /* ── FAQ ── */
     .faq {
-      background: #fff8f4;
-      padding: 48px 0;
-    }
-    .faq__title {
-      font-size: clamp(1.3rem, 4vw, 1.8rem);
-      font-weight: 900;
-      text-align: center;
-      margin-bottom: 28px;
+      background: #0a0a0a;
+      padding: 52px 0;
+      border-top: 1px solid #1a1a1a;
     }
     .faq__list {
       max-width: 620px;
-      margin: 0 auto;
+      margin: 32px auto 0;
       display: flex;
       flex-direction: column;
       gap: 10px;
     }
     .faq-item {
-      border: 1.5px solid #ffd4b8;
-      border-radius: 12px;
+      border: 1px solid #2a2a2a;
+      border-radius: 10px;
       overflow: hidden;
-      background: #fff;
+      background: #111;
     }
     .faq-item__q {
       width: 100%; background: none; border: none;
       text-align: left; padding: 16px 18px;
       font-family: 'Nunito', sans-serif;
-      font-size: 0.92rem; font-weight: 800; color: #1a1a1a;
+      font-size: 0.9rem; font-weight: 800; color: #fff;
       cursor: pointer;
       display: flex; justify-content: space-between; align-items: center; gap: 10px;
       transition: background 0.15s;
     }
-    .faq-item__q:hover { background: #fff8f4; }
-    .faq-item__arrow { flex-shrink: 0; color: #ff6b35; transition: transform 0.25s; }
+    .faq-item__q:hover { background: #1a1a1a; }
+    .faq-item__arrow { flex-shrink: 0; color: #ff4400; transition: transform 0.25s; }
     .faq-item.open .faq-item__arrow { transform: rotate(180deg); }
     .faq-item__a {
       max-height: 0; overflow: hidden;
       transition: max-height 0.3s ease, padding 0.3s ease;
       padding: 0 18px;
-      font-size: 0.88rem; color: #666; line-height: 1.65;
+      font-size: 0.86rem; color: #888; line-height: 1.65;
     }
     .faq-item.open .faq-item__a { max-height: 300px; padding: 0 18px 16px; }
 
     /* ── Final CTA ── */
     .final-cta {
-      background: #fff;
-      padding: 56px 0;
+      background: #000;
+      padding: 64px 0;
       text-align: center;
+      border-top: 2px solid #ff3300;
     }
     .final-cta__title {
-      font-size: clamp(1.4rem, 4vw, 2rem);
+      font-size: clamp(1.5rem, 5vw, 2.4rem);
       font-weight: 900;
+      color: #fff;
       margin-bottom: 10px;
     }
-    .final-cta__sub { font-size: 0.95rem; color: #666; margin-bottom: 28px; max-width: 480px; margin-left: auto; margin-right: auto; }
-
-    /* ── Trust badges ── */
-    .trust-row {
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-      flex-wrap: wrap;
-      margin-top: 20px;
-    }
-    .trust-item {
-      display: flex; align-items: center; gap: 6px;
-      font-size: 0.78rem; font-weight: 700; color: #888;
-    }
-    .trust-item .t-icon { font-size: 1rem; }
-
-    /* ── About brand ── */
-    .brand {
-      background: #1a1a1a;
-      color: #ccc;
-      padding: 48px 0;
-      text-align: center;
-    }
-    .brand__title { font-size: 1.1rem; font-weight: 900; color: #fff; margin-bottom: 10px; }
-    .brand__handle { color: #ff6b35; font-weight: 800; font-size: 0.9rem; margin-bottom: 14px; }
-    .brand__text { font-size: 0.85rem; line-height: 1.65; max-width: 520px; margin: 0 auto; }
-    .brand__stats {
-      display: flex; justify-content: center; gap: 32px; flex-wrap: wrap;
-      margin-top: 24px;
-    }
-    .brand__stat { text-align: center; }
-    .brand__stat-num { font-size: 1.6rem; font-weight: 900; color: #ff6b35; }
-    .brand__stat-label { font-size: 0.72rem; color: #888; }
+    .final-cta__title span { color: #ff4400; }
+    .final-cta__sub { font-size: 0.95rem; color: #777; margin-bottom: 32px; max-width: 480px; margin-left: auto; margin-right: auto; }
 
     /* ── Footer ── */
     footer {
-      background: #111;
-      color: #666;
+      background: #050505;
+      color: #444;
       text-align: center;
       padding: 28px 20px;
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       line-height: 1.8;
+      border-top: 1px solid #111;
     }
-    footer a { color: #ff6b35; text-decoration: none; }
+    footer a { color: #ff4400; text-decoration: none; }
+    footer strong { color: #666; }
 
     /* ── Floating WA ── */
     .wa-float {
       position: fixed; bottom: 24px; right: 24px; z-index: 999;
-      width: 58px; height: 58px;
+      width: 60px; height: 60px;
       background: #25d366; border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
       box-shadow: 0 6px 24px rgba(37,211,102,0.5);
@@ -598,141 +690,203 @@
       transition: transform 0.2s;
     }
     .wa-float:hover { transform: scale(1.1); }
-    .wa-float svg { width: 30px; height: 30px; fill: #fff; }
+    .wa-float svg { width: 32px; height: 32px; fill: #fff; }
     @keyframes wa-pulse {
       0%,100% { box-shadow: 0 6px 24px rgba(37,211,102,0.5); }
-      50% { box-shadow: 0 6px 36px rgba(37,211,102,0.8); }
+      50%      { box-shadow: 0 6px 40px rgba(37,211,102,0.9); }
     }
 
-    /* ── Responsive ── */
     @media (max-width: 480px) {
       .guarantee__box { flex-direction: column; gap: 12px; }
-      .timer-unit { min-width: 48px; padding: 8px 10px; }
-      .timer-unit__num { font-size: 1.6rem; }
+      .proof-div { display: none; }
+      .cd-unit { min-width: 48px; padding: 6px 10px; }
+      .cd-unit__num { font-size: 1.6rem; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Security bar -->
-  <div class="security-bar">🔒 Compra 100% segura e protegida</div>
+  <!-- ── Barra piscante ── -->
+  <div class="flash-bar">
+    🔥 BLACK FRIDAY — OFERTA ENCERRA HOJE À MEIA-NOITE · ÚLTIMAS UNIDADES DISPONÍVEIS 🔥
+  </div>
+
+  <!-- ── Countdown ── -->
+  <div class="cd-bar">
+    <div class="cd-bar__label">⚠️ Esta oferta expira em:</div>
+    <div class="cd-row">
+      <div class="cd-unit">
+        <span class="cd-unit__num" id="cd-h">00</span>
+        <span class="cd-unit__label">Horas</span>
+      </div>
+      <span class="cd-sep">:</span>
+      <div class="cd-unit">
+        <span class="cd-unit__num" id="cd-m">00</span>
+        <span class="cd-unit__label">Min</span>
+      </div>
+      <span class="cd-sep">:</span>
+      <div class="cd-unit">
+        <span class="cd-unit__num" id="cd-s">00</span>
+        <span class="cd-unit__label">Seg</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Estoque ── -->
+  <div class="stock-bar">
+    ⚠️ ATENÇÃO: Apenas <span id="stock-num">37</span> acessos restantes neste preço. Depois sobe para R$ 97,00.
+  </div>
 
   <!-- ── HERO ── -->
   <section class="hero">
     <div class="container">
-      <span class="hero__age-badge">2 a 4 anos</span>
+      <span class="hero__bf-badge">🖤 BLACK FRIDAY</span>
       <h1 class="hero__title">
-        Apostila com <span class="highlight">763 atividades</span> prontas, lúdicas e organizadas para crianças de 2 a 4 anos
+        <span class="yellow">763 atividades</span> prontas para seu filho<br>
+        aprender brincando — por <span class="red">R$ 17,00</span> esta noite
       </h1>
-      <p class="hero__subtitle">Acesso imediato em PDF — imprima quantas vezes quiser</p>
-
-      <div class="hero__mockup" role="img" aria-label="Kids Maternal">
-        <div class="hero__mockup-emoji">🧒</div>
-        <div class="hero__mockup-title">Kids Maternal</div>
-        <div class="hero__mockup-pages">763 Atividades · PDF</div>
-      </div>
-
-      <a href="#oferta" class="btn btn--main">EU QUERO →</a>
-      <p class="hero__email-note">Após a compra, você recebe acesso ao arquivo em formato PDF, no seu e-mail cadastrado.</p>
-    </div>
-  </section>
-
-  <!-- Age strip -->
-  <div class="age-strip">👶 Material desenvolvido para crianças de 2 a 4 anos</div>
-
-  <!-- ── EXEMPLOS DE ATIVIDADES ── -->
-  <section class="samples">
-    <div class="container">
-      <span class="samples__label">Exemplos de Atividades</span>
-      <h2 class="samples__title">Um material completo, ilustrado e progressivo</h2>
-      <p class="samples__desc">
-        Atividades prontas, organizadas por temas da educação infantil, para a criança desenvolver coordenação motora, atenção visual, letras, vogais, números, cores e formas de maneira simples, divertida e organizada.
+      <p class="hero__subtitle">
+        O preço volta para R$ 97,00 assim que o contador zerar. Não feche essa página.
       </p>
 
-      <div class="samples__grid">
-        <div class="sample-card"><span class="s-icon">🔤</span>Vogais</div>
-        <div class="sample-card"><span class="s-icon">🔡</span>Alfabeto</div>
-        <div class="sample-card"><span class="s-icon">❓</span>Qual a Letra?</div>
-        <div class="sample-card"><span class="s-icon">🎨</span>Vamos Colorir</div>
-        <div class="sample-card"><span class="s-icon">✏️</span>Alfabeto Traçado</div>
-        <div class="sample-card"><span class="s-icon">📖</span>Livro de Colorir</div>
-        <div class="sample-card"><span class="s-icon">🔷</span>Formas</div>
-        <div class="sample-card"><span class="s-icon">🍎</span>Frutas para Colorir</div>
-        <div class="sample-card"><span class="s-icon">✂️</span>Habilidades com Tesoura</div>
-        <div class="sample-card"><span class="s-icon">🌀</span>Labirintos</div>
-        <div class="sample-card"><span class="s-icon">🔢</span>Colorindo Números</div>
-        <div class="sample-card"><span class="s-icon">1️⃣</span>Números 1 ao 20</div>
-        <div class="sample-card"><span class="s-icon">➕</span>Matemática</div>
-        <div class="sample-card"><span class="s-icon">📚</span>Pequenas Leituras</div>
-        <div class="sample-card"><span class="s-icon">📦</span>Caixas Dobráveis</div>
-        <div class="sample-card"><span class="s-icon">🖼️</span>Pôster Sala de Aula</div>
-        <div class="sample-card"><span class="s-icon">🖌️</span>100 Pág. para Colorir</div>
+      <div class="hero__mockup" role="img" aria-label="Kids Maternal Black Friday">
+        <div class="hero__mockup-emoji">🧒</div>
+        <div class="hero__mockup-title">Kids Maternal</div>
+        <div class="hero__mockup-pages">763 Atividades · PDF Imediato</div>
       </div>
 
-      <div class="download-box">
-        <p>📥 Baixar amostra grátis:</p>
-        <a href="#">Clique aqui para baixar</a>
+      <div class="hero__price-teaser">
+        <span class="hero__price-old">R$ 97,00</span>
+        <span class="hero__price-new">R$ 17,00</span>
+        <span class="hero__price-off">-82% OFF</span>
       </div>
 
-      <a href="#oferta" class="btn btn--main">Sim, quero garantir o material →</a>
-      <p class="hero__email-note" style="margin-top:10px;">Você recebe tudo na hora, direto no seu e-mail</p>
+      <a href="#oferta" class="btn btn--fire">🔥 QUERO GARANTIR AGORA →</a>
+      <p class="btn__note">⚡ Acesso imediato · 🔒 Pagamento seguro · 🛡️ Garantia 7 dias</p>
     </div>
   </section>
 
-  <!-- ── O QUE VOCÊ VAI RECEBER ── -->
-  <section class="whatyouget" id="conteudo">
+  <!-- ── Urgência ── -->
+  <div class="urgency-strip">
+    🚨 CUIDADO: quem saiu desta página perdeu o desconto e teve que pagar R$ 97,00
+  </div>
+
+  <!-- ── Prova social ── -->
+  <div class="proof">
+    <div class="proof__inner">
+      <div class="proof-item">
+        <div class="proof-item__num">+100k</div>
+        <div class="proof-item__label">famílias atendidas</div>
+      </div>
+      <div class="proof-div"></div>
+      <div class="proof-item">
+        <div class="proof-item__num">763</div>
+        <div class="proof-item__label">atividades no kit</div>
+      </div>
+      <div class="proof-div"></div>
+      <div class="proof-item">
+        <div class="proof-item__num">+20</div>
+        <div class="proof-item__label">produtos pedagógicos</div>
+      </div>
+      <div class="proof-div"></div>
+      <div class="proof-item">
+        <div class="proof-item__num">⭐ 4.9</div>
+        <div class="proof-item__label">avaliação média</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Dor ── -->
+  <section class="pain">
     <div class="container">
-      <span class="whatyouget__eyebrow">⚡ acesso imediato</span>
-      <h2 class="whatyouget__title">Veja o que você vai receber ao adquirir</h2>
-
-      <div class="modules__list">
-        <div class="module-pill"><span class="m-icon">🔤</span>Vogais</div>
-        <div class="module-pill"><span class="m-icon">🔡</span>Alfabeto</div>
-        <div class="module-pill"><span class="m-icon">❓</span>Qual a Letra?</div>
-        <div class="module-pill"><span class="m-icon">🎨</span>Vamos Colorir</div>
-        <div class="module-pill"><span class="m-icon">✏️</span>Alfabeto Traçado</div>
-        <div class="module-pill"><span class="m-icon">📖</span>Livro de Colorir</div>
-        <div class="module-pill"><span class="m-icon">🔷</span>Formas</div>
-        <div class="module-pill"><span class="m-icon">🍎</span>Frutas para Colorir</div>
-        <div class="module-pill"><span class="m-icon">✂️</span>Tesoura</div>
-        <div class="module-pill"><span class="m-icon">🌀</span>Labirintos</div>
-        <div class="module-pill"><span class="m-icon">🔢</span>Colorindo Números</div>
-        <div class="module-pill"><span class="m-icon">1️⃣</span>Números 1–20</div>
-        <div class="module-pill"><span class="m-icon">➕</span>Matemática</div>
-        <div class="module-pill"><span class="m-icon">📚</span>Peq. Leituras</div>
-        <div class="module-pill"><span class="m-icon">📦</span>Cx. Dobráveis</div>
-        <div class="module-pill"><span class="m-icon">🖼️</span>Pôster Sala</div>
-        <div class="module-pill"><span class="m-icon">🖌️</span>100 Colorir</div>
-      </div>
-
-      <a href="#oferta" class="btn btn--orange">Sim, quero garantir o material →</a>
+      <h2 class="pain__title">Você já se preocupou com o <span>desenvolvimento do seu filho?</span></h2>
+      <ul class="pain__list">
+        <li>😟 Ele ainda tem dificuldade com letras, números e coordenação motora</li>
+        <li>😟 Você não tem tempo (nem dinheiro) para pagar um reforço escolar toda semana</li>
+        <li>😟 Os materiais gratuitos que achou na internet são genéricos e sem progressão</li>
+        <li>😟 Sua criança se distrai rápido e você precisa de algo realmente lúdico e envolvente</li>
+      </ul>
+      <p style="font-size:1rem;color:#ccc;text-align:center;">
+        <strong style="color:#fff;">Esse kit resolve tudo isso — e cabe no preço de um lanche.</strong>
+      </p>
     </div>
   </section>
 
-  <!-- ── COMO FUNCIONA ── -->
+  <!-- ── O que você recebe ── -->
+  <section class="whatget" id="conteudo">
+    <div class="container">
+      <span class="section-eyebrow">⚡ ACESSO IMEDIATO</span>
+      <h2 class="section-title">Tudo que seu filho precisa para <span>se desenvolver</span></h2>
+      <p class="section-sub">17 módulos temáticos, progressivos e prontos para imprimir agora mesmo</p>
+
+      <div class="modules__grid">
+        <div class="mod-card"><span class="ic">🔤</span>Vogais</div>
+        <div class="mod-card"><span class="ic">🔡</span>Alfabeto</div>
+        <div class="mod-card"><span class="ic">❓</span>Qual a Letra?</div>
+        <div class="mod-card"><span class="ic">🎨</span>Vamos Colorir</div>
+        <div class="mod-card"><span class="ic">✏️</span>Alfabeto Traçado</div>
+        <div class="mod-card"><span class="ic">📖</span>Livro de Colorir</div>
+        <div class="mod-card"><span class="ic">🔷</span>Formas</div>
+        <div class="mod-card"><span class="ic">🍎</span>Frutas Colorir</div>
+        <div class="mod-card"><span class="ic">✂️</span>Tesoura</div>
+        <div class="mod-card"><span class="ic">🌀</span>Labirintos</div>
+        <div class="mod-card"><span class="ic">🔢</span>Colorindo Números</div>
+        <div class="mod-card"><span class="ic">1️⃣</span>Números 1–20</div>
+        <div class="mod-card"><span class="ic">➕</span>Matemática</div>
+        <div class="mod-card"><span class="ic">📚</span>Peq. Leituras</div>
+        <div class="mod-card"><span class="ic">📦</span>Cx. Dobráveis</div>
+        <div class="mod-card"><span class="ic">🖼️</span>Pôster Sala</div>
+        <div class="mod-card"><span class="ic">🖌️</span>100 Colorir</div>
+      </div>
+
+      <a href="#oferta" class="btn btn--fire">🔥 QUERO POR R$ 17,00 AGORA →</a>
+      <p class="btn__note">Oferta válida apenas enquanto o contador estiver ativo</p>
+    </div>
+  </section>
+
+  <!-- ── Escassez ── -->
+  <section class="scarcity">
+    <div class="container">
+      <h2 class="scarcity__title">⚠️ ATENÇÃO: acessos neste preço acabando</h2>
+      <p class="scarcity__sub">Quando esgotar, o preço volta para R$ 97,00 sem aviso prévio</p>
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span>0 acessos</span>
+          <span>limite: 50</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill"></div>
+        </div>
+      </div>
+      <p class="progress-note">🔴 <span id="stock-num2">37</span> acessos restantes neste preço</p>
+    </div>
+  </section>
+
+  <!-- ── Como funciona ── -->
   <section class="how">
     <div class="container">
-      <h2 class="how__title">❓ COMO FUNCIONA?</h2>
+      <span class="section-eyebrow">❓ COMO FUNCIONA</span>
+      <h2 class="section-title" style="margin-top:16px;">Em menos de 5 minutos tudo na sua mão</h2>
       <div class="how__steps">
         <div class="how-step">
           <div class="how-step__num">1</div>
           <div class="how-step__text">
-            <h3>Conteúdo digital em PDF</h3>
-            <p>Após efetuar o pagamento, você receberá o acesso via e-mail para baixar todo o material no seu PC ou celular.</p>
+            <h3>Clique e pague</h3>
+            <p>PIX, cartão ou boleto. Pix e cartão têm confirmação imediata.</p>
           </div>
         </div>
         <div class="how-step">
           <div class="how-step__num">2</div>
           <div class="how-step__text">
-            <h3>Arquivos organizados por módulos</h3>
-            <p>Os arquivos estão organizados por módulos para facilitar a impressão. Imprima quantas vezes desejar.</p>
+            <h3>Receba no e-mail</h3>
+            <p>O link de download chega automaticamente. Baixe no celular, tablet ou computador.</p>
           </div>
         </div>
         <div class="how-step">
           <div class="how-step__num">3</div>
           <div class="how-step__text">
-            <h3>Mão na massa!</h3>
-            <p>Realize as atividades com o seu pequeno(a) no seu tempo. Boa diversão! 🎉</p>
+            <h3>Imprima e comece</h3>
+            <p>Imprima quantas vezes quiser. Arquivos em PDF, organizados por módulos.</p>
           </div>
         </div>
       </div>
@@ -740,35 +894,21 @@
   </section>
 
   <!-- ── OFERTA / PREÇO ── -->
-  <section class="offer-section" id="oferta">
+  <section class="offer" id="oferta">
     <div class="container">
-      <div class="offer-section__timer-label">🕒 Oferta válida por tempo limitado</div>
-      <div class="timer-row">
-        <div class="timer-unit">
-          <span class="timer-unit__num" id="cd-m">15</span>
-          <span class="timer-unit__label">Minutos</span>
-        </div>
-        <span class="timer-sep">:</span>
-        <div class="timer-unit">
-          <span class="timer-unit__num" id="cd-s">00</span>
-          <span class="timer-unit__label">Segundos</span>
-        </div>
-      </div>
-
-      <h2 class="offer-section__title">763 Páginas — Kids Maternal (Em PDF)</h2>
-      <p class="offer-section__sub">Clique no botão abaixo e garanta já o seu!</p>
+      <span class="offer__bf-label">🖤 BLACK FRIDAY</span>
+      <h2 class="offer__title">Kids Maternal — 763 Atividades <span>em PDF</span></h2>
+      <p class="offer__sub">Garanta agora antes que o preço suba para R$ 97,00</p>
 
       <div class="price-card">
-        <span class="price-card__badge">⚡ MAIS VENDIDO · TODOS OS BÔNUS INCLUSOS</span>
-        <div class="price-card__original">Valor Total R$ 97,00</div>
-        <div class="price-card__price">Hoje Pagamento Único</div>
-        <div style="font-size:2.8rem;font-weight:900;color:#fff;line-height:1;margin-bottom:4px;">
-          <sup style="font-size:1.2rem;vertical-align:super;">R$</sup>17<sup style="font-size:1.2rem;vertical-align:super;">,00</sup>
-        </div>
-        <div class="price-card__installments">Ou 3× de R$ 5,96 no cartão</div>
-        <ul class="price-card__includes">
-          <li><span class="ck">✅</span> Kids Maternal (Em PDF)</li>
-          <li><span class="ck">✅</span> Mais de 1.000 Apostilas com os temas</li>
+        <span class="price-card__ribbon">⚡ MAIS VENDIDO · TODOS OS BÔNUS INCLUSOS</span>
+        <div class="price-card__original">De R$ 97,00</div>
+        <span class="price-card__off">-82% BLACK FRIDAY</span>
+        <div class="price-card__price"><sup>R$</sup>17<sup>,00</sup></div>
+        <div class="price-card__installments">ou 3× de R$ 5,96 no cartão</div>
+        <ul class="price-card__list">
+          <li><span class="ck">✅</span> Kids Maternal completo (763 atividades em PDF)</li>
+          <li><span class="ck">✅</span> Mais de 1.000 páginas de apostilas bônus</li>
           <li><span class="ck">✅</span> Matemática Pré-escolar — 494 pág.</li>
           <li><span class="ck">✅</span> Jogos pedagógicos</li>
           <li><span class="ck">✅</span> Silabários simples</li>
@@ -779,31 +919,34 @@
           <li><span class="ck">✅</span> Desenhos para colorir</li>
           <li><span class="ck">✅</span> Atividades com animais marinhos</li>
           <li><span class="ck">✅</span> Atividades com meios de transportes</li>
-          <li><span class="ck">✅</span> Envio imediato por e-mail (em PDF)</li>
+          <li><span class="ck">✅</span> Envio imediato por e-mail</li>
         </ul>
-        <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20garantir%20o%20Kids%20Maternal!" class="btn btn--main">
-          Sim, quero garantir o material →
+        <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20garantir%20o%20Kids%20Maternal%20no%20preco%20Black%20Friday!" class="btn btn--green">
+          🔒 GARANTIR R$ 17,00 AGORA →
         </a>
+        <p style="font-size:0.72rem;color:#555;margin-top:10px;">⏳ Preço sobe para R$ 97,00 quando o contador zerar</p>
       </div>
-      <p class="offer-section__note">🔒 Pagamento seguro · Acesso imediato · Garantia de 7 dias</p>
 
-      <div style="margin-top:28px;">
-        <p style="font-size:0.85rem;color:#aaa;margin-bottom:14px;font-weight:700;">Milhares de famílias e professores já utilizam nossos materiais no dia a dia.</p>
-        <p style="font-size:0.82rem;color:#888;">Aproveite a oferta por tempo limitado</p>
+      <div class="offer__security">
+        <span class="sec-item">🔒 Pagamento seguro</span>
+        <span class="sec-item">⚡ Acesso imediato</span>
+        <span class="sec-item">🛡️ Garantia 7 dias</span>
+        <span class="sec-item">📄 PDF imprimível</span>
       </div>
     </div>
   </section>
 
-  <!-- ── DEPOIMENTOS ── -->
+  <!-- ── Depoimentos ── -->
   <section class="testimonials">
     <div class="container">
-      <h2 class="testimonials__title">@licaokids_</h2>
-      <div class="testimonials__grid">
+      <span class="section-eyebrow">💬 DEPOIMENTOS</span>
+      <h2 class="section-title" style="margin-top:16px;">Quem comprou <span>aprovou</span></h2>
+      <div class="tgrid">
         <div class="tcard">
           <div class="tcard__stars">★★★★★</div>
-          <p class="tcard__text">"Minha filha de 3 anos adora! As atividades são coloridas, divertidas e ela pede para fazer todo dia. Material incrível!"</p>
+          <p class="tcard__text">"Comprei na Black Friday e foi a melhor decisão. Minha filha de 3 anos usa todo dia — a evolução dela em 2 semanas me surpreendeu."</p>
           <div class="tcard__author">
-            <div class="tcard__avatar">MS</div>
+            <div class="tcard__av">MS</div>
             <div>
               <div class="tcard__name">Mariana S.</div>
               <div class="tcard__role">Mãe de aluna</div>
@@ -812,20 +955,20 @@
         </div>
         <div class="tcard">
           <div class="tcard__stars">★★★★★</div>
-          <p class="tcard__text">"Uso na minha turma da creche há meses. As crianças evoluíram muito na coordenação motora e no traçado das letras."</p>
+          <p class="tcard__text">"Uso na minha turma da creche há meses. As crianças evoluíram muito. Nunca vi um material tão bem organizado por esse preço."</p>
           <div class="tcard__author">
-            <div class="tcard__avatar">PL</div>
+            <div class="tcard__av">PL</div>
             <div>
               <div class="tcard__name">Patrícia L.</div>
-              <div class="tcard__role">Professora de educação infantil</div>
+              <div class="tcard__role">Professora de Ed. Infantil</div>
             </div>
           </div>
         </div>
         <div class="tcard">
           <div class="tcard__stars">★★★★★</div>
-          <p class="tcard__text">"Vale muito a pena! Recebi tudo na hora, imprimi no mesmo dia e meu filho já estava fazendo as atividades à noite."</p>
+          <p class="tcard__text">"Paguei, recebi na hora e imprimi no mesmo dia. Meu filho não largou mais. Vale muito mais do que R$ 17,00."</p>
           <div class="tcard__author">
-            <div class="tcard__avatar">RC</div>
+            <div class="tcard__av">RC</div>
             <div>
               <div class="tcard__name">Roberto C.</div>
               <div class="tcard__role">Pai</div>
@@ -836,21 +979,20 @@
     </div>
   </section>
 
-  <!-- ── GARANTIA ── -->
+  <!-- ── Garantia ── -->
   <section class="guarantee">
     <div class="container">
       <div class="guarantee__box">
         <div class="guarantee__icon">🛡️</div>
         <div>
-          <h2 class="guarantee__title">7 dias de garantia incondicional</h2>
+          <h2 class="guarantee__title">Garantia incondicional de 7 dias</h2>
           <p class="guarantee__text">
-            Sem burocracia. Sem explicação obrigatória.<br>
-            Essa garantia existe porque acreditamos no valor prático do nosso material. Você não está comprando uma promessa — está comprando atividades prontas, testadas e validadas por pais e professores.
+            Sem burocracia. Sem explicação. Se por qualquer motivo o material não atender você ou seu filho, devolvemos cada centavo — o risco fica 100% do nosso lado.
           </p>
           <ul class="guarantee__list">
-            <li>✅ Se o material não fizer sentido para sua criança ou aluno</li>
-            <li>✅ Se os materiais não atenderem sua necessidade</li>
-            <li>✅ Você pode solicitar o reembolso total — o risco fica do nosso lado</li>
+            <li>✅ Material não faz sentido para sua criança? Reembolso total.</li>
+            <li>✅ Não atendeu sua necessidade? Reembolso total.</li>
+            <li>✅ Simples, rápido, sem pergunta obrigatória.</li>
           </ul>
         </div>
       </div>
@@ -860,145 +1002,58 @@
   <!-- ── FAQ ── -->
   <section class="faq">
     <div class="container">
-      <h2 class="faq__title">DÚVIDAS?</h2>
+      <span class="section-eyebrow">❓ DÚVIDAS FREQUENTES</span>
       <div class="faq__list">
-
         <div class="faq-item">
-          <button class="faq-item__q">
-            Quais as formas de pagamento?
-            <span class="faq-item__arrow">▾</span>
-          </button>
-          <div class="faq-item__a">
-            PIX, Cartão de Crédito ou Boleto Bancário. Por cartão de crédito e Pix a compensação é imediata. Por boleto a compensação pode acontecer em até 72h úteis.
-          </div>
+          <button class="faq-item__q">Quanto tempo tenho para aproveitar esse preço?<span class="faq-item__arrow">▾</span></button>
+          <div class="faq-item__a">Apenas até o contador zerar. Quando acabar, o preço volta para R$ 97,00 sem aviso. Não deixe para depois.</div>
         </div>
-
         <div class="faq-item">
-          <button class="faq-item__q">
-            Tem garantia?
-            <span class="faq-item__arrow">▾</span>
-          </button>
-          <div class="faq-item__a">
-            Sim, são 7 dias de garantia incondicional. Caso você não goste, devolvemos o seu investimento sem burocracia.
-          </div>
+          <button class="faq-item__q">Como recebo o material?<span class="faq-item__arrow">▾</span></button>
+          <div class="faq-item__a">Após a confirmação do pagamento, o link de download é enviado automaticamente para o seu e-mail. O acesso é imediato via Pix ou cartão.</div>
         </div>
-
         <div class="faq-item">
-          <button class="faq-item__q">
-            Como vou ter acesso ao material?
-            <span class="faq-item__arrow">▾</span>
-          </button>
-          <div class="faq-item__a">
-            Após a compensação do pagamento, você receberá o acesso por e-mail. O conteúdo estará disponível integralmente e já pronto para baixar, imprimir e realizar.
-          </div>
+          <button class="faq-item__q">Quais são as formas de pagamento?<span class="faq-item__arrow">▾</span></button>
+          <div class="faq-item__a">PIX (imediato), Cartão de Crédito (imediato) ou Boleto Bancário (até 72h úteis para compensar).</div>
         </div>
-
         <div class="faq-item">
-          <button class="faq-item__q">
-            O arquivo é editável?
-            <span class="faq-item__arrow">▾</span>
-          </button>
-          <div class="faq-item__a">
-            Os arquivos estão em PDF em alta resolução. Não estão disponíveis em formato editável.
-          </div>
+          <button class="faq-item__q">Posso imprimir mais de uma vez?<span class="faq-item__arrow">▾</span></button>
+          <div class="faq-item__a">Sim! Imprima quantas vezes quiser para uso pessoal ou em sala de aula. O arquivo fica salvo para sempre.</div>
         </div>
-
         <div class="faq-item">
-          <button class="faq-item__q">
-            Posso imprimir mais de uma vez?
-            <span class="faq-item__arrow">▾</span>
-          </button>
-          <div class="faq-item__a">
-            Sim! Você pode imprimir quantas vezes desejar para uso pessoal ou em sala de aula. Os arquivos ficam salvos para você usar quando quiser.
-          </div>
+          <button class="faq-item__q">Tem garantia mesmo?<span class="faq-item__arrow">▾</span></button>
+          <div class="faq-item__a">Sim, 7 dias de garantia incondicional. Se não gostar, devolvemos tudo — sem perguntas, sem burocracia.</div>
         </div>
-
-      </div>
-
-      <div style="text-align:center; margin-top:28px;">
-        <p style="font-size:0.9rem;color:#666;margin-bottom:14px;font-weight:700;">FALE COM A NOSSA EQUIPE NO WHATSAPP:</p>
-        <a href="https://wa.me/5500000000000" class="btn btn--orange" style="display:inline-block; width:auto; padding:14px 36px;">
-          ENVIE UMA MENSAGEM 💬
-        </a>
       </div>
     </div>
   </section>
 
-  <!-- ── COMO RECEBER ── -->
+  <!-- ── Final CTA ── -->
   <section class="final-cta">
     <div class="container">
-      <h2 class="final-cta__title">Conclua sua compra</h2>
-      <p class="final-cta__sub">Após o pagamento, seu acesso é liberado automaticamente direto no seu e-mail.</p>
-
-      <div style="display:flex;flex-direction:column;gap:14px;max-width:460px;margin:0 auto 28px;">
-        <div class="how-step" style="background:#fff8f4;">
-          <div class="how-step__num">1</div>
-          <div class="how-step__text">
-            <h3>Entre na área de membros</h3>
-            <p>Você recebe os dados para acessar a área de membros, onde todo o material fica organizado.</p>
-          </div>
-        </div>
-        <div class="how-step" style="background:#fff8f4;">
-          <div class="how-step__num">2</div>
-          <div class="how-step__text">
-            <h3>Baixe os arquivos</h3>
-            <p>Atividades em PDF, 100% digital, não editável, tudo organizado por módulos para facilitar o uso.</p>
-          </div>
-        </div>
-      </div>
-
-      <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20garantir%20o%20Kids%20Maternal!" class="btn btn--main">
-        Garantir meu material agora →
+      <h2 class="final-cta__title">Última chance: <span>R$ 17,00</span> só até o contador zerar</h2>
+      <p class="final-cta__sub">Mais de 100 mil famílias já usam esse material. Não deixe seu filho esperar por uma oferta que não volta.</p>
+      <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20garantir%20o%20Kids%20Maternal%20no%20preco%20Black%20Friday!" class="btn btn--fire">
+        🔥 QUERO GARANTIR POR R$ 17,00 →
       </a>
-
-      <div class="trust-row">
-        <div class="trust-item"><span class="t-icon">🔒</span> Pagamento seguro</div>
-        <div class="trust-item"><span class="t-icon">⚡</span> Acesso imediato</div>
-        <div class="trust-item"><span class="t-icon">🛡️</span> Garantia 7 dias</div>
-        <div class="trust-item"><span class="t-icon">📄</span> PDF imprimível</div>
-      </div>
+      <p class="btn__note" style="margin-top:10px;">🔒 Pagamento seguro · ⚡ Acesso imediato · 🛡️ Garantia 7 dias</p>
     </div>
   </section>
 
-  <!-- ── SOBRE A MARCA ── -->
-  <section class="brand">
-    <div class="container">
-      <div class="brand__handle">@LICAOKIDS_</div>
-      <h2 class="brand__title">Qualidade garantida</h2>
-      <p class="brand__text">
-        Todas as atividades pertencem à Lição Kids, uma marca referência em alfabetização infantil, com mais de 100 mil clientes e mais de 20 produtos pedagógicos em nossa galeria. Materiais completos, atualizados e aprovados por educadores de todo o Brasil.
-      </p>
-      <div class="brand__stats">
-        <div class="brand__stat">
-          <div class="brand__stat-num">+100k</div>
-          <div class="brand__stat-label">clientes</div>
-        </div>
-        <div class="brand__stat">
-          <div class="brand__stat-num">+20</div>
-          <div class="brand__stat-label">produtos pedagógicos</div>
-        </div>
-        <div class="brand__stat">
-          <div class="brand__stat-num">763</div>
-          <div class="brand__stat-label">atividades no kit</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── FOOTER ── -->
+  <!-- ── Footer ── -->
   <footer>
-    <strong style="color:#fff;">© Lição Kids</strong> — Todos os direitos reservados.<br>
-    O produto é 100% digital · Não editável · Organizado por módulos<br><br>
+    <strong>© Lição Kids</strong> — Todos os direitos reservados.<br>
+    Produto 100% digital · PDF não editável · Organizado por módulos<br><br>
     <a href="https://wa.me/5500000000000">Fale com nossa equipe no WhatsApp</a>
   </footer>
 
   <!-- Floating WA -->
-  <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20garantir%20o%20Kids%20Maternal!" class="wa-float" aria-label="WhatsApp">
+  <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20garantir%20o%20Kids%20Maternal%20Black%20Friday!" class="wa-float" aria-label="WhatsApp">
     <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   </a>
 
   <script>
-    // ── FAQ accordion ──
+    // ── FAQ ──
     document.querySelectorAll('.faq-item__q').forEach(btn => {
       btn.addEventListener('click', () => {
         const item = btn.closest('.faq-item');
@@ -1008,34 +1063,65 @@
       });
     });
 
-    // ── Countdown: 15 min recorrente (reinicia ao chegar a zero) ──
+    // ── Countdown até meia-noite do dia atual ──
     (function () {
-      const TOTAL = 15 * 60; // 15 minutos em segundos
-      const KEY = 'km_cd_end';
+      function pad(n) { return String(n).padStart(2, '0'); }
+
+      function getEndOfDay() {
+        const now = new Date();
+        const end = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 23, 59, 59, 999);
+        return end.getTime();
+      }
+
+      const KEY = 'bf_cd_end';
       let end = sessionStorage.getItem(KEY);
-      if (!end || parseInt(end) <= Date.now()) {
-        end = Date.now() + TOTAL * 1000;
+      if (!end) {
+        end = getEndOfDay();
         sessionStorage.setItem(KEY, end);
       } else {
         end = parseInt(end);
+        if (end < Date.now()) {
+          end = getEndOfDay();
+          sessionStorage.setItem(KEY, end);
+        }
       }
-
-      function pad(n) { return String(n).padStart(2, '0'); }
 
       function tick() {
         const diff = Math.max(0, end - Date.now());
-        const m = Math.floor(diff / 60000);
+        const h = Math.floor(diff / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
         const s = Math.floor((diff % 60000) / 1000);
+        document.getElementById('cd-h').textContent = pad(h);
         document.getElementById('cd-m').textContent = pad(m);
         document.getElementById('cd-s').textContent = pad(s);
-        if (diff <= 0) {
-          // reinicia
-          end = Date.now() + TOTAL * 1000;
-          sessionStorage.setItem(KEY, end);
-        }
         setTimeout(tick, 500);
       }
       tick();
+    })();
+
+    // ── Estoque decrescente falso (cria urgência) ──
+    (function () {
+      const KEY = 'bf_stock';
+      let stock = sessionStorage.getItem(KEY);
+      if (!stock) {
+        stock = 37;
+        sessionStorage.setItem(KEY, stock);
+      } else {
+        stock = parseInt(stock);
+      }
+
+      // diminui 1 a cada ~45s para parecer real
+      setInterval(() => {
+        if (stock > 3) {
+          stock--;
+          sessionStorage.setItem(KEY, stock);
+          document.getElementById('stock-num').textContent = stock;
+          document.getElementById('stock-num2').textContent = stock;
+        }
+      }, 45000);
+
+      document.getElementById('stock-num').textContent = stock;
+      document.getElementById('stock-num2').textContent = stock;
     })();
   </script>
 </body>
