@@ -3,134 +3,102 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OFERTA DE FERIADO – Kids Maternal | 763 Atividades</title>
+  <title>Kids Maternal – Atividades para as Férias</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body { font-family: 'Nunito', sans-serif; background: #0a0a0a; color: #f0f0f0; line-height: 1.6; }
+    body { font-family: 'Nunito', sans-serif; background: #fff; color: #1a1a1a; line-height: 1.6; }
 
     .container { width: 92%; max-width: 720px; margin: 0 auto; }
-    .text-center { text-align: center; }
 
-    /* ── Barra piscante topo ── */
-    .flash-bar {
-      background: #ff0000;
+    /* ── Barra topo ── */
+    .topbar {
+      background: #f97316;
       color: #fff;
       text-align: center;
-      padding: 11px 16px;
-      font-size: 0.85rem;
-      font-weight: 900;
-      letter-spacing: 0.04em;
-      animation: flash-bg 1.2s infinite;
-    }
-    @keyframes flash-bg {
-      0%,100% { background: #cc0000; }
-      50%      { background: #ff2222; }
+      padding: 10px 16px;
+      font-size: 0.83rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
     }
 
-    /* ── Countdown bar ── */
+    /* ── Countdown ── */
     .cd-bar {
-      background: #111;
-      border-bottom: 2px solid #ff3300;
+      background: #fff7ed;
+      border-bottom: 2px solid #fed7aa;
       padding: 14px 16px;
       text-align: center;
     }
     .cd-bar__label {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 800;
-      color: #ff4400;
+      color: #ea580c;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       margin-bottom: 8px;
     }
-    .cd-row {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
+    .cd-row { display: inline-flex; align-items: center; gap: 8px; }
     .cd-unit {
-      background: #1a1a1a;
-      border: 2px solid #ff3300;
+      background: #fff;
+      border: 2px solid #fed7aa;
       border-radius: 8px;
-      padding: 8px 14px;
+      padding: 7px 13px;
       text-align: center;
-      min-width: 58px;
+      min-width: 54px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
     }
-    .cd-unit__num {
-      display: block;
-      font-size: 2rem;
-      font-weight: 900;
-      color: #ff4400;
-      line-height: 1;
-    }
-    .cd-unit__label {
-      font-size: 0.6rem;
-      color: #888;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-    .cd-sep { font-size: 1.8rem; font-weight: 900; color: #ff3300; }
+    .cd-unit__num { display: block; font-size: 1.8rem; font-weight: 900; color: #ea580c; line-height: 1; }
+    .cd-unit__label { font-size: 0.58rem; color: #aaa; text-transform: uppercase; letter-spacing: 0.06em; }
+    .cd-sep { font-size: 1.6rem; font-weight: 900; color: #f97316; }
 
     /* ── Stock bar ── */
     .stock-bar {
-      background: #111;
-      padding: 10px 16px;
+      background: #fef9c3;
+      border-bottom: 1px solid #fde68a;
+      padding: 9px 16px;
       text-align: center;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 800;
-      color: #ffaa00;
-      border-bottom: 1px solid #222;
+      color: #92400e;
     }
-    .stock-bar span { color: #ff4400; }
+    .stock-bar span { color: #dc2626; }
 
     /* ── Hero ── */
     .hero {
-      background: linear-gradient(180deg, #0a0a0a 0%, #111 100%);
+      background: linear-gradient(160deg, #fff7ed 0%, #fff 60%);
       padding: 52px 0 44px;
       text-align: center;
-      border-bottom: 1px solid #222;
-      position: relative;
-      overflow: hidden;
+      border-bottom: 1px solid #fed7aa;
     }
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: -60px; left: 50%; transform: translateX(-50%);
-      width: 500px; height: 500px;
-      background: radial-gradient(circle, rgba(255,50,0,0.12) 0%, transparent 70%);
-      pointer-events: none;
-    }
-    .hero__bf-badge {
+    .hero__badge {
       display: inline-block;
-      background: #ff3300;
+      background: #f97316;
       color: #fff;
       font-size: 0.75rem;
       font-weight: 900;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       padding: 5px 18px;
       border-radius: 4px;
       margin-bottom: 20px;
-      box-shadow: 0 0 20px rgba(255,51,0,0.5);
     }
     .hero__title {
-      font-size: clamp(1.6rem, 5.5vw, 2.8rem);
+      font-size: clamp(1.6rem, 5.5vw, 2.7rem);
       font-weight: 900;
       line-height: 1.2;
-      color: #fff;
+      color: #1a1a1a;
       margin-bottom: 14px;
       max-width: 640px;
       margin-left: auto;
       margin-right: auto;
     }
-    .hero__title .red { color: #ff4400; }
-    .hero__title .yellow { color: #ffcc00; }
+    .hero__title .orange { color: #ea580c; }
     .hero__subtitle {
       font-size: 1.05rem;
-      color: #aaa;
+      color: #666;
       margin-bottom: 28px;
       max-width: 500px;
       margin-left: auto;
@@ -140,12 +108,12 @@
     /* Mockup */
     .hero__mockup {
       width: 100%;
-      max-width: 300px;
+      max-width: 290px;
       margin: 0 auto 28px;
       border-radius: 16px;
-      background: linear-gradient(135deg, #1a0000 0%, #3d0000 50%, #1a0000 100%);
-      border: 2px solid #ff3300;
-      box-shadow: 0 0 40px rgba(255,51,0,0.3), 0 20px 60px rgba(0,0,0,0.6);
+      background: linear-gradient(135deg, #fff7ed 0%, #fed7aa 100%);
+      border: 2px solid #fdba74;
+      box-shadow: 0 16px 48px rgba(249,115,22,0.15);
       aspect-ratio: 3/4;
       display: flex;
       flex-direction: column;
@@ -156,10 +124,10 @@
       overflow: hidden;
     }
     .hero__mockup::after {
-      content: 'OFERTA FERIADO';
+      content: 'FÉRIAS';
       position: absolute;
-      top: 14px; right: -22px;
-      background: #ff3300;
+      top: 14px; right: -20px;
+      background: #f97316;
       color: #fff;
       font-size: 0.6rem;
       font-weight: 900;
@@ -167,38 +135,38 @@
       padding: 4px 28px;
       transform: rotate(45deg);
     }
-    .hero__mockup-emoji { font-size: 3.8rem; }
-    .hero__mockup-title { font-size: 1.2rem; font-weight: 900; color: #fff; text-align: center; padding: 0 16px; }
+    .hero__mockup-emoji { font-size: 3.6rem; }
+    .hero__mockup-title { font-size: 1.1rem; font-weight: 900; color: #7c2d12; text-align: center; padding: 0 16px; }
     .hero__mockup-pages {
-      background: rgba(255,51,0,0.3);
-      border: 1px solid #ff3300;
+      background: rgba(249,115,22,0.15);
+      border: 1px solid #fdba74;
       border-radius: 20px;
-      padding: 4px 14px;
+      padding: 3px 13px;
       font-size: 0.75rem;
       font-weight: 900;
-      color: #ff9988;
+      color: #9a3412;
     }
 
-    /* Price highlight hero */
-    .hero__price-teaser {
+    /* Price teaser */
+    .hero__price-row {
       display: inline-flex;
       align-items: center;
-      gap: 14px;
-      background: #1a1a1a;
-      border: 2px solid #ff3300;
+      gap: 12px;
+      background: #fff7ed;
+      border: 2px solid #fed7aa;
       border-radius: 12px;
-      padding: 12px 24px;
-      margin-bottom: 28px;
+      padding: 11px 22px;
+      margin-bottom: 26px;
     }
-    .hero__price-old { font-size: 1rem; color: #666; text-decoration: line-through; }
-    .hero__price-new { font-size: 2rem; font-weight: 900; color: #ff4400; }
+    .hero__price-old { font-size: 0.95rem; color: #aaa; text-decoration: line-through; }
+    .hero__price-new { font-size: 2rem; font-weight: 900; color: #ea580c; }
     .hero__price-off {
-      background: #ff3300;
+      background: #ea580c;
       color: #fff;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 900;
-      padding: 4px 10px;
-      border-radius: 6px;
+      padding: 3px 10px;
+      border-radius: 4px;
     }
 
     /* Buttons */
@@ -212,98 +180,59 @@
       border-radius: 8px;
       transition: transform 0.15s, filter 0.15s, box-shadow 0.15s;
     }
-    .btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    .btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
     .btn:active { transform: translateY(0); }
-
-    .btn--fire {
-      background: linear-gradient(135deg, #ff6600 0%, #cc2200 100%);
+    .btn--orange {
+      background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
       color: #fff;
-      font-size: 1.15rem;
-      padding: 20px 44px;
-      box-shadow: 0 8px 30px rgba(255,51,0,0.5);
+      font-size: 1.1rem;
+      padding: 18px 40px;
+      box-shadow: 0 8px 28px rgba(234,88,12,0.35);
       display: block;
       width: 100%;
       max-width: 440px;
       margin: 0 auto;
       text-align: center;
-      letter-spacing: 0.03em;
-      animation: btn-pulse 2s infinite;
+      animation: btn-pulse 2.2s infinite;
     }
     @keyframes btn-pulse {
-      0%,100% { box-shadow: 0 8px 30px rgba(255,51,0,0.5); }
-      50%      { box-shadow: 0 8px 50px rgba(255,51,0,0.8); }
+      0%,100% { box-shadow: 0 8px 28px rgba(234,88,12,0.35); }
+      50%      { box-shadow: 0 8px 44px rgba(234,88,12,0.6); }
     }
     .btn--green {
-      background: linear-gradient(135deg, #00cc55 0%, #009933 100%);
+      background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
       color: #fff;
-      font-size: 1.15rem;
-      padding: 20px 44px;
-      box-shadow: 0 8px 30px rgba(0,200,80,0.4);
+      font-size: 1.1rem;
+      padding: 18px 40px;
+      box-shadow: 0 8px 28px rgba(22,163,74,0.35);
       display: block;
       width: 100%;
       max-width: 440px;
       margin: 0 auto;
       text-align: center;
-      letter-spacing: 0.03em;
-      animation: btn-pulse-green 2s infinite;
+      animation: btn-pulse-green 2.2s infinite;
     }
     @keyframes btn-pulse-green {
-      0%,100% { box-shadow: 0 8px 30px rgba(0,200,80,0.4); }
-      50%      { box-shadow: 0 8px 50px rgba(0,200,80,0.7); }
+      0%,100% { box-shadow: 0 8px 28px rgba(22,163,74,0.35); }
+      50%      { box-shadow: 0 8px 44px rgba(22,163,74,0.6); }
     }
-    .btn__note { font-size: 0.75rem; color: #666; text-align: center; margin-top: 8px; }
+    .btn__note { font-size: 0.75rem; color: #aaa; text-align: center; margin-top: 8px; }
 
     /* ── Urgency strip ── */
     .urgency-strip {
-      background: #ff3300;
+      background: #ea580c;
       color: #fff;
       text-align: center;
-      padding: 13px 16px;
-      font-size: 0.88rem;
-      font-weight: 900;
-      letter-spacing: 0.03em;
+      padding: 12px 16px;
+      font-size: 0.86rem;
+      font-weight: 800;
     }
 
-    /* ── Pain section ── */
-    .pain {
-      background: #0f0f0f;
-      padding: 52px 0;
-      border-bottom: 1px solid #1a1a1a;
-    }
-    .pain__title {
-      font-size: clamp(1.3rem, 4vw, 1.9rem);
-      font-weight: 900;
-      color: #fff;
-      margin-bottom: 24px;
-      text-align: center;
-    }
-    .pain__title span { color: #ff4400; }
-    .pain__list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      max-width: 560px;
-      margin: 0 auto 32px;
-    }
-    .pain__list li {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      background: #1a1a1a;
-      border: 1px solid #2a2a2a;
-      border-radius: 10px;
-      padding: 14px 16px;
-      font-size: 0.92rem;
-      color: #ccc;
-    }
-
-    /* ── Proof numbers ── */
+    /* ── Proof bar ── */
     .proof {
-      background: #111;
-      padding: 36px 0;
-      border-top: 1px solid #1a1a1a;
-      border-bottom: 1px solid #1a1a1a;
+      background: #fff;
+      border-bottom: 1px solid #f3f4f6;
+      padding: 28px 0;
     }
     .proof__inner {
       display: flex;
@@ -313,47 +242,86 @@
       flex-wrap: wrap;
     }
     .proof-item { text-align: center; }
-    .proof-item__num {
-      font-size: 1.8rem;
-      font-weight: 900;
-      color: #ff4400;
-      line-height: 1;
-    }
-    .proof-item__label { font-size: 0.72rem; color: #666; margin-top: 2px; }
-    .proof-div { width: 1px; height: 36px; background: #2a2a2a; }
+    .proof-item__num { font-size: 1.7rem; font-weight: 900; color: #ea580c; line-height: 1; }
+    .proof-item__label { font-size: 0.7rem; color: #999; margin-top: 2px; }
+    .proof-div { width: 1px; height: 32px; background: #e5e7eb; }
 
-    /* ── What you get ── */
-    .whatget {
-      background: #0a0a0a;
+    /* ── Pain ── */
+    .pain {
+      background: #fff;
       padding: 52px 0;
-      text-align: center;
-    }
-    .section-eyebrow {
-      display: inline-block;
-      background: #ff3300;
-      color: #fff;
-      font-size: 0.72rem;
-      font-weight: 900;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      padding: 5px 16px;
-      border-radius: 4px;
-      margin-bottom: 16px;
+      border-bottom: 1px solid #f3f4f6;
     }
     .section-title {
       font-size: clamp(1.3rem, 4vw, 2rem);
       font-weight: 900;
-      color: #fff;
+      color: #1a1a1a;
       margin-bottom: 10px;
+      text-align: center;
     }
-    .section-title span { color: #ff4400; }
+    .section-title span { color: #ea580c; }
     .section-sub {
       font-size: 0.95rem;
       color: #777;
-      margin-bottom: 32px;
+      margin-bottom: 28px;
       max-width: 500px;
       margin-left: auto;
       margin-right: auto;
+      text-align: center;
+    }
+    .section-eyebrow {
+      display: inline-block;
+      background: #fff7ed;
+      border: 1.5px solid #fed7aa;
+      color: #ea580c;
+      font-size: 0.72rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 4px 14px;
+      border-radius: 4px;
+      margin-bottom: 14px;
+    }
+    .pain__list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 560px;
+      margin: 0 auto 28px;
+    }
+    .pain__list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: #fafafa;
+      border: 1px solid #f0f0f0;
+      border-radius: 10px;
+      padding: 13px 16px;
+      font-size: 0.92rem;
+      color: #444;
+    }
+    .pain__list li .ic { flex-shrink: 0; font-size: 1.1rem; }
+    .pain__answer {
+      background: #fff7ed;
+      border: 2px solid #fed7aa;
+      border-radius: 12px;
+      padding: 18px 20px;
+      max-width: 560px;
+      margin: 0 auto;
+      font-size: 0.95rem;
+      color: #7c2d12;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    /* ── What you get ── */
+    .whatget {
+      background: #fff7ed;
+      padding: 52px 0;
+      text-align: center;
+      border-top: 1px solid #fed7aa;
+      border-bottom: 1px solid #fed7aa;
     }
     .modules__grid {
       display: grid;
@@ -362,358 +330,325 @@
       margin-bottom: 32px;
     }
     .mod-card {
-      background: #111;
-      border: 1px solid #2a2a2a;
+      background: #fff;
+      border: 1.5px solid #fed7aa;
       border-radius: 10px;
-      padding: 16px 10px;
+      padding: 15px 10px;
       text-align: center;
       font-size: 0.8rem;
       font-weight: 700;
-      color: #ccc;
-      transition: border-color 0.2s, transform 0.2s;
+      color: #333;
+      transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
     }
-    .mod-card:hover { border-color: #ff3300; transform: translateY(-2px); }
+    .mod-card:hover { border-color: #f97316; transform: translateY(-2px); box-shadow: 0 4px 14px rgba(249,115,22,0.12); }
     .mod-card .ic { font-size: 1.5rem; display: block; margin-bottom: 6px; }
 
-    /* ── Scarcity block ── */
+    /* ── Scarcity ── */
     .scarcity {
-      background: #110000;
-      border-top: 2px solid #ff3300;
-      border-bottom: 2px solid #ff3300;
+      background: #fff;
+      border-top: 2px solid #fde68a;
+      border-bottom: 2px solid #fde68a;
       padding: 32px 0;
       text-align: center;
     }
-    .scarcity__title {
-      font-size: clamp(1.1rem, 3.5vw, 1.6rem);
-      font-weight: 900;
-      color: #ff4400;
-      margin-bottom: 10px;
-    }
-    .scarcity__sub { font-size: 0.9rem; color: #ccc; margin-bottom: 20px; }
+    .scarcity__title { font-size: clamp(1rem, 3.5vw, 1.5rem); font-weight: 900; color: #dc2626; margin-bottom: 8px; }
+    .scarcity__sub { font-size: 0.88rem; color: #666; margin-bottom: 20px; }
     .progress-wrap { max-width: 420px; margin: 0 auto 10px; }
-    .progress-label {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.75rem;
-      color: #888;
-      margin-bottom: 6px;
-    }
-    .progress-bar {
-      background: #1a1a1a;
-      border-radius: 20px;
-      height: 14px;
-      overflow: hidden;
-    }
+    .progress-label { display: flex; justify-content: space-between; font-size: 0.72rem; color: #aaa; margin-bottom: 6px; }
+    .progress-bar { background: #f3f4f6; border-radius: 20px; height: 13px; overflow: hidden; }
     .progress-fill {
       height: 100%;
       border-radius: 20px;
-      background: linear-gradient(90deg, #ff6600, #ff0000);
+      background: linear-gradient(90deg, #f97316, #dc2626);
       width: 83%;
       position: relative;
     }
     .progress-fill::after {
       content: '';
       position: absolute;
-      top: 0; left: 0; right: 0; bottom: 0;
-      background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.15) 50%, transparent 100%);
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
       animation: shimmer 1.5s infinite;
     }
     @keyframes shimmer { 0% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
-    .progress-note { font-size: 0.75rem; color: #ff4400; font-weight: 800; margin-top: 6px; }
+    .progress-note { font-size: 0.75rem; color: #dc2626; font-weight: 800; margin-top: 6px; }
 
     /* ── How it works ── */
     .how {
-      background: #0f0f0f;
+      background: #fff;
       padding: 52px 0;
       text-align: center;
+      border-bottom: 1px solid #f3f4f6;
     }
     .how__steps {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
       max-width: 500px;
-      margin: 32px auto 0;
+      margin: 28px auto 0;
     }
     .how-step {
       display: flex;
       align-items: flex-start;
-      gap: 16px;
+      gap: 14px;
       text-align: left;
-      background: #1a1a1a;
-      border: 1px solid #2a2a2a;
+      background: #fafafa;
+      border: 1px solid #f0f0f0;
       border-radius: 12px;
-      padding: 18px 20px;
+      padding: 16px 18px;
     }
     .how-step__num {
       flex-shrink: 0;
-      width: 38px; height: 38px;
-      background: #ff3300;
+      width: 36px; height: 36px;
+      background: #f97316;
       color: #fff;
       border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
-      font-weight: 900; font-size: 1rem;
+      font-weight: 900; font-size: 0.95rem;
     }
-    .how-step__text h3 { font-size: 0.95rem; font-weight: 800; color: #fff; margin-bottom: 3px; }
-    .how-step__text p { font-size: 0.84rem; color: #777; }
+    .how-step__text h3 { font-size: 0.93rem; font-weight: 800; color: #1a1a1a; margin-bottom: 2px; }
+    .how-step__text p { font-size: 0.83rem; color: #777; }
 
-    /* ── Offer / Price ── */
+    /* ── Offer ── */
     .offer {
-      background: #000;
+      background: #fff7ed;
       padding: 60px 0;
       text-align: center;
-      border-top: 2px solid #ff3300;
+      border-top: 2px solid #fed7aa;
     }
-    .offer__bf-label {
+    .offer__eyebrow {
       display: inline-block;
-      background: #ff3300;
+      background: #f97316;
       color: #fff;
-      font-size: 1rem;
+      font-size: 0.75rem;
       font-weight: 900;
       text-transform: uppercase;
-      letter-spacing: 0.15em;
-      padding: 8px 24px;
+      letter-spacing: 0.1em;
+      padding: 5px 18px;
       border-radius: 4px;
-      margin-bottom: 20px;
-      box-shadow: 0 0 30px rgba(255,51,0,0.6);
+      margin-bottom: 18px;
     }
-    .offer__title {
-      font-size: clamp(1.4rem, 4.5vw, 2.2rem);
-      font-weight: 900;
-      color: #fff;
-      margin-bottom: 8px;
-    }
-    .offer__title span { color: #ff4400; }
-    .offer__sub { font-size: 0.9rem; color: #666; margin-bottom: 32px; }
+    .offer__title { font-size: clamp(1.4rem, 4.5vw, 2.1rem); font-weight: 900; color: #1a1a1a; margin-bottom: 6px; }
+    .offer__title span { color: #ea580c; }
+    .offer__sub { font-size: 0.9rem; color: #888; margin-bottom: 28px; }
 
     .price-card {
-      background: #0f0f0f;
-      border: 2px solid #ff3300;
+      background: #fff;
+      border: 2px solid #fed7aa;
       border-radius: 16px;
       padding: 36px 24px;
       max-width: 400px;
-      margin: 0 auto 24px;
+      margin: 0 auto 20px;
       position: relative;
-      box-shadow: 0 0 40px rgba(255,51,0,0.2);
+      box-shadow: 0 8px 32px rgba(249,115,22,0.1);
     }
     .price-card__ribbon {
       position: absolute;
-      top: -15px; left: 50%; transform: translateX(-50%);
-      background: #ff3300;
+      top: -14px; left: 50%; transform: translateX(-50%);
+      background: #f97316;
       color: #fff;
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       font-weight: 900;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
-      padding: 5px 20px;
+      letter-spacing: 0.07em;
+      padding: 4px 18px;
       border-radius: 4px;
       white-space: nowrap;
-      box-shadow: 0 4px 14px rgba(255,51,0,0.5);
+      box-shadow: 0 4px 12px rgba(249,115,22,0.3);
     }
-    .price-card__original { font-size: 1rem; color: #555; text-decoration: line-through; margin-bottom: 2px; }
+    .price-card__original { font-size: 0.95rem; color: #bbb; text-decoration: line-through; margin-bottom: 2px; }
     .price-card__off {
       display: inline-block;
-      background: #ff3300;
-      color: #fff;
-      font-size: 0.8rem;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1.5px solid #fde68a;
+      font-size: 0.78rem;
       font-weight: 900;
       padding: 3px 12px;
       border-radius: 4px;
       margin-bottom: 10px;
     }
-    .price-card__price {
-      font-size: 3.5rem;
-      font-weight: 900;
-      color: #fff;
-      line-height: 1;
-      margin-bottom: 4px;
-    }
-    .price-card__price sup { font-size: 1.3rem; vertical-align: super; }
-    .price-card__installments { font-size: 0.88rem; color: #777; margin-bottom: 24px; }
+    .price-card__price { font-size: 3.4rem; font-weight: 900; color: #ea580c; line-height: 1; margin-bottom: 4px; }
+    .price-card__price sup { font-size: 1.2rem; vertical-align: super; }
+    .price-card__installments { font-size: 0.86rem; color: #aaa; margin-bottom: 22px; }
     .price-card__list {
       list-style: none;
       text-align: left;
       display: flex;
       flex-direction: column;
       gap: 8px;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
     .price-card__list li {
       display: flex;
       align-items: flex-start;
       gap: 10px;
       font-size: 0.84rem;
-      color: #ccc;
+      color: #444;
       line-height: 1.4;
     }
-    .ck { color: #00cc55; flex-shrink: 0; }
+    .ck { color: #16a34a; flex-shrink: 0; }
     .offer__security {
       display: flex;
       justify-content: center;
       gap: 20px;
       flex-wrap: wrap;
-      margin-top: 16px;
+      margin-top: 14px;
     }
-    .sec-item { font-size: 0.75rem; color: #555; font-weight: 700; display: flex; gap: 5px; align-items: center; }
+    .sec-item { font-size: 0.74rem; color: #aaa; font-weight: 700; display: flex; gap: 5px; align-items: center; }
 
     /* ── Testimonials ── */
     .testimonials {
-      background: #0f0f0f;
+      background: #fff;
       padding: 52px 0;
       text-align: center;
-      border-top: 1px solid #1a1a1a;
+      border-top: 1px solid #f3f4f6;
     }
     .tgrid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 14px;
-      margin-top: 32px;
+      margin-top: 28px;
     }
     .tcard {
-      background: #111;
-      border: 1px solid #2a2a2a;
+      background: #fafafa;
+      border: 1.5px solid #f0f0f0;
       border-radius: 12px;
       padding: 20px 18px;
       text-align: left;
     }
-    .tcard__stars { color: #ffcc00; font-size: 0.95rem; margin-bottom: 8px; }
-    .tcard__text { font-size: 0.84rem; color: #aaa; line-height: 1.6; margin-bottom: 12px; font-style: italic; }
+    .tcard__stars { color: #f59e0b; font-size: 0.95rem; margin-bottom: 8px; }
+    .tcard__text { font-size: 0.84rem; color: #555; line-height: 1.6; margin-bottom: 12px; font-style: italic; }
     .tcard__author { display: flex; align-items: center; gap: 10px; }
     .tcard__av {
       width: 34px; height: 34px; border-radius: 50%;
-      background: #ff3300;
+      background: #f97316;
       display: flex; align-items: center; justify-content: center;
       color: #fff; font-weight: 900; font-size: 0.8rem; flex-shrink: 0;
     }
-    .tcard__name { font-weight: 800; font-size: 0.82rem; color: #fff; }
-    .tcard__role { font-size: 0.72rem; color: #666; }
+    .tcard__name { font-weight: 800; font-size: 0.82rem; color: #1a1a1a; }
+    .tcard__role { font-size: 0.72rem; color: #aaa; }
 
     /* ── Guarantee ── */
     .guarantee {
-      background: #000;
-      padding: 52px 0;
-      border-top: 1px solid #1a1a1a;
+      background: #f0fdf4;
+      padding: 48px 0;
+      border-top: 1px solid #bbf7d0;
+      border-bottom: 1px solid #bbf7d0;
     }
     .guarantee__box {
-      background: #0d1a0d;
-      border: 2px solid #00aa44;
-      border-radius: 16px;
-      padding: 36px 28px;
       display: flex;
       align-items: flex-start;
       gap: 20px;
       max-width: 600px;
       margin: 0 auto;
+      background: #fff;
+      border: 2px solid #86efac;
+      border-radius: 16px;
+      padding: 32px 26px;
     }
-    .guarantee__icon { font-size: 3.5rem; flex-shrink: 0; }
-    .guarantee__title { font-size: 1.3rem; font-weight: 900; color: #00cc55; margin-bottom: 10px; }
-    .guarantee__text { font-size: 0.9rem; color: #aaa; line-height: 1.65; }
-    .guarantee__list { list-style: none; margin-top: 12px; display: flex; flex-direction: column; gap: 6px; }
-    .guarantee__list li { font-size: 0.86rem; color: #aaa; display: flex; gap: 8px; }
+    .guarantee__icon { font-size: 3.2rem; flex-shrink: 0; }
+    .guarantee__title { font-size: 1.2rem; font-weight: 900; color: #15803d; margin-bottom: 8px; }
+    .guarantee__text { font-size: 0.9rem; color: #555; line-height: 1.65; }
+    .guarantee__list { list-style: none; margin-top: 10px; display: flex; flex-direction: column; gap: 6px; }
+    .guarantee__list li { font-size: 0.86rem; color: #666; display: flex; gap: 8px; }
 
     /* ── FAQ ── */
     .faq {
-      background: #0a0a0a;
+      background: #fff;
       padding: 52px 0;
-      border-top: 1px solid #1a1a1a;
+      border-top: 1px solid #f3f4f6;
     }
     .faq__list {
       max-width: 620px;
-      margin: 32px auto 0;
+      margin: 28px auto 0;
       display: flex;
       flex-direction: column;
       gap: 10px;
     }
     .faq-item {
-      border: 1px solid #2a2a2a;
+      border: 1.5px solid #f0f0f0;
       border-radius: 10px;
       overflow: hidden;
-      background: #111;
+      background: #fafafa;
     }
     .faq-item__q {
       width: 100%; background: none; border: none;
-      text-align: left; padding: 16px 18px;
+      text-align: left; padding: 15px 18px;
       font-family: 'Nunito', sans-serif;
-      font-size: 0.9rem; font-weight: 800; color: #fff;
+      font-size: 0.9rem; font-weight: 800; color: #1a1a1a;
       cursor: pointer;
       display: flex; justify-content: space-between; align-items: center; gap: 10px;
       transition: background 0.15s;
     }
-    .faq-item__q:hover { background: #1a1a1a; }
-    .faq-item__arrow { flex-shrink: 0; color: #ff4400; transition: transform 0.25s; }
+    .faq-item__q:hover { background: #fff7ed; }
+    .faq-item__arrow { flex-shrink: 0; color: #f97316; transition: transform 0.25s; }
     .faq-item.open .faq-item__arrow { transform: rotate(180deg); }
     .faq-item__a {
       max-height: 0; overflow: hidden;
       transition: max-height 0.3s ease, padding 0.3s ease;
       padding: 0 18px;
-      font-size: 0.86rem; color: #888; line-height: 1.65;
+      font-size: 0.86rem; color: #666; line-height: 1.65; background: #fff;
     }
-    .faq-item.open .faq-item__a { max-height: 300px; padding: 0 18px 16px; }
+    .faq-item.open .faq-item__a { max-height: 300px; padding: 0 18px 15px; }
 
     /* ── Final CTA ── */
     .final-cta {
-      background: #000;
-      padding: 64px 0;
+      background: linear-gradient(160deg, #fff7ed 0%, #fff 100%);
+      padding: 60px 0;
       text-align: center;
-      border-top: 2px solid #ff3300;
+      border-top: 2px solid #fed7aa;
     }
-    .final-cta__title {
-      font-size: clamp(1.5rem, 5vw, 2.4rem);
-      font-weight: 900;
-      color: #fff;
-      margin-bottom: 10px;
-    }
-    .final-cta__title span { color: #ff4400; }
-    .final-cta__sub { font-size: 0.95rem; color: #777; margin-bottom: 32px; max-width: 480px; margin-left: auto; margin-right: auto; }
+    .final-cta__title { font-size: clamp(1.4rem, 4.5vw, 2.2rem); font-weight: 900; color: #1a1a1a; margin-bottom: 10px; }
+    .final-cta__title span { color: #ea580c; }
+    .final-cta__sub { font-size: 0.95rem; color: #777; margin-bottom: 28px; max-width: 480px; margin-left: auto; margin-right: auto; }
 
     /* ── Footer ── */
     footer {
-      background: #050505;
-      color: #444;
+      background: #1a1a1a;
+      color: #666;
       text-align: center;
       padding: 28px 20px;
       font-size: 0.75rem;
       line-height: 1.8;
-      border-top: 1px solid #111;
     }
-    footer a { color: #ff4400; text-decoration: none; }
-    footer strong { color: #666; }
+    footer a { color: #f97316; text-decoration: none; }
+    footer strong { color: #aaa; }
 
     /* ── Floating WA ── */
     .wa-float {
       position: fixed; bottom: 24px; right: 24px; z-index: 999;
-      width: 60px; height: 60px;
+      width: 58px; height: 58px;
       background: #25d366; border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 6px 24px rgba(37,211,102,0.5);
+      box-shadow: 0 6px 24px rgba(37,211,102,0.45);
       text-decoration: none;
       animation: wa-pulse 2.5s infinite;
       transition: transform 0.2s;
     }
     .wa-float:hover { transform: scale(1.1); }
-    .wa-float svg { width: 32px; height: 32px; fill: #fff; }
+    .wa-float svg { width: 30px; height: 30px; fill: #fff; }
     @keyframes wa-pulse {
-      0%,100% { box-shadow: 0 6px 24px rgba(37,211,102,0.5); }
-      50%      { box-shadow: 0 6px 40px rgba(37,211,102,0.9); }
+      0%,100% { box-shadow: 0 6px 24px rgba(37,211,102,0.45); }
+      50%      { box-shadow: 0 6px 40px rgba(37,211,102,0.8); }
     }
 
     @media (max-width: 480px) {
       .guarantee__box { flex-direction: column; gap: 12px; }
       .proof-div { display: none; }
-      .cd-unit { min-width: 48px; padding: 6px 10px; }
-      .cd-unit__num { font-size: 1.6rem; }
     }
   </style>
 </head>
 <body>
 
-  <!-- ── Barra piscante ── -->
-  <div class="flash-bar">
-    🎉 OFERTA DE FERIADO — ENCERRA HOJE À MEIA-NOITE · ÚLTIMAS UNIDADES DISPONÍVEIS 🎉
+  <!-- Barra topo -->
+  <div class="topbar">
+    🏖️ OFERTA DE FÉRIAS — Válida só enquanto durar o estoque desta semana
   </div>
 
-  <!-- ── Countdown ── -->
+  <!-- Countdown -->
   <div class="cd-bar">
-    <div class="cd-bar__label">⚠️ Esta oferta expira em:</div>
+    <div class="cd-bar__label">⏳ Oferta encerra em:</div>
     <div class="cd-row">
       <div class="cd-unit">
         <span class="cd-unit__num" id="cd-h">00</span>
@@ -732,48 +667,48 @@
     </div>
   </div>
 
-  <!-- ── Estoque ── -->
+  <!-- Estoque -->
   <div class="stock-bar">
-    ⚠️ ATENÇÃO: Apenas <span id="stock-num">37</span> acessos restantes neste preço. Depois sobe para R$ 97,00.
+    ⚠️ Apenas <span id="stock-num">37</span> acessos restantes neste preço — depois volta para R$ 97,00
   </div>
 
   <!-- ── HERO ── -->
   <section class="hero">
     <div class="container">
-      <span class="hero__bf-badge">🎉 OFERTA ESPECIAL DE FERIADO</span>
+      <span class="hero__badge">🏖️ OFERTA ESPECIAL DE FÉRIAS</span>
       <h1 class="hero__title">
-        <span class="yellow">763 atividades</span> prontas para seu filho<br>
-        aprender brincando — por <span class="red">R$ 17,00</span> esta noite
+        Seu filho nas férias sem saber o que fazer?<br>
+        <span class="orange">763 atividades prontas</span> resolvem isso agora.
       </h1>
       <p class="hero__subtitle">
-        O preço volta para R$ 97,00 assim que o contador zerar. Não feche essa página.
+        Material em PDF para imprimir em casa — atividades lúdicas, organizadas e prontas para crianças de 2 a 4 anos aproveitarem as férias de verdade.
       </p>
 
-      <div class="hero__mockup" role="img" aria-label="Kids Maternal Black Friday">
-        <div class="hero__mockup-emoji">🧒</div>
+      <div class="hero__mockup" role="img" aria-label="Kids Maternal Férias">
+        <div class="hero__mockup-emoji">🧒🎨</div>
         <div class="hero__mockup-title">Kids Maternal</div>
-        <div class="hero__mockup-pages">763 Atividades · PDF Imediato</div>
+        <div class="hero__mockup-pages">763 Atividades · PDF</div>
       </div>
 
-      <div class="hero__price-teaser">
+      <div class="hero__price-row">
         <span class="hero__price-old">R$ 97,00</span>
         <span class="hero__price-new">R$ 17,00</span>
-        <span class="hero__price-off">-82% OFF</span>
+        <span class="hero__price-off">-82% FÉRIAS</span>
       </div>
 
-      <a href="#oferta" class="btn btn--fire">🎉 QUERO GARANTIR AGORA →</a>
+      <a href="#oferta" class="btn btn--orange">🎨 QUERO AS ATIVIDADES AGORA →</a>
       <p class="btn__note">⚡ Acesso imediato · 🔒 Pagamento seguro · 🛡️ Garantia 7 dias</p>
     </div>
   </section>
 
-  <!-- ── Urgência ── -->
+  <!-- Urgency strip -->
   <div class="urgency-strip">
-      🎉 OFERTA DE FERIADO: quem saiu desta página perdeu o desconto e teve que pagar R$ 97,00
+    ⏰ Essa oferta de férias não se repete — quando o contador zerar, o preço volta ao normal
   </div>
 
-  <!-- ── Prova social ── -->
+  <!-- Prova social -->
   <div class="proof">
-    <div class="proof__inner">
+    <div class="proof__inner container">
       <div class="proof-item">
         <div class="proof-item__num">+100k</div>
         <div class="proof-item__label">famílias atendidas</div>
@@ -796,28 +731,30 @@
     </div>
   </div>
 
-  <!-- ── Dor ── -->
+  <!-- ── DOR ── -->
   <section class="pain">
-    <div class="container">
-      <h2 class="pain__title">Você já se preocupou com o <span>desenvolvimento do seu filho?</span></h2>
+    <div class="container text-center">
+      <span class="section-eyebrow">A REALIDADE DAS FÉRIAS</span>
+      <h2 class="section-title" style="margin-top:14px;">Férias chegaram — e agora?</h2>
+      <p class="section-sub">Todo pai e mãe conhece essa cena:</p>
       <ul class="pain__list">
-        <li>😟 Ele ainda tem dificuldade com letras, números e coordenação motora</li>
-        <li>😟 Você não tem tempo (nem dinheiro) para pagar um reforço escolar toda semana</li>
-        <li>😟 Os materiais gratuitos que achou na internet são genéricos e sem progressão</li>
-        <li>😟 Sua criança se distrai rápido e você precisa de algo realmente lúdico e envolvente</li>
+        <li><span class="ic">📱</span> Criança pedindo celular logo cedo porque não tem o que fazer</li>
+        <li><span class="ic">😩</span> Você trabalhando ou descansando, mas sem nenhuma atividade à mão</li>
+        <li><span class="ic">🔍</span> Procurando atividades na internet e encontrando páginas soltas, sem sequência</li>
+        <li><span class="ic">💸</span> Curso presencial ou reforço nas férias custando caro demais para o que entrega</li>
       </ul>
-      <p style="font-size:1rem;color:#ccc;text-align:center;">
-        <strong style="color:#fff;">Esse kit resolve tudo isso — e cabe no preço de um lanche.</strong>
-      </p>
+      <div class="pain__answer">
+        💡 <strong>Este kit resolve exatamente isso:</strong> 763 atividades impressas, organizadas por tema e nível — você entrega para a criança e as férias viram aprendizado sem esforço.
+      </div>
     </div>
   </section>
 
-  <!-- ── O que você recebe ── -->
+  <!-- ── O QUE TEM NO KIT ── -->
   <section class="whatget" id="conteudo">
     <div class="container">
       <span class="section-eyebrow">⚡ ACESSO IMEDIATO</span>
-      <h2 class="section-title">Tudo que seu filho precisa para <span>se desenvolver</span></h2>
-      <p class="section-sub">17 módulos temáticos, progressivos e prontos para imprimir agora mesmo</p>
+      <h2 class="section-title" style="margin-top:14px;">Tudo que a criança precisa <span>nas férias</span></h2>
+      <p class="section-sub">17 temas diferentes — do traçado de letras a labirintos e recortes. Semanas de atividades prontas.</p>
 
       <div class="modules__grid">
         <div class="mod-card"><span class="ic">🔤</span>Vogais</div>
@@ -839,20 +776,20 @@
         <div class="mod-card"><span class="ic">🖌️</span>100 Colorir</div>
       </div>
 
-      <a href="#oferta" class="btn btn--fire">🎉 QUERO POR R$ 17,00 AGORA →</a>
-      <p class="btn__note">Oferta de feriado válida apenas enquanto o contador estiver ativo</p>
+      <a href="#oferta" class="btn btn--orange">🎨 VER OFERTA DE FÉRIAS →</a>
+      <p class="btn__note">Válido enquanto durar o estoque desta semana</p>
     </div>
   </section>
 
-  <!-- ── Escassez ── -->
+  <!-- ── ESCASSEZ ── -->
   <section class="scarcity">
     <div class="container">
-      <h2 class="scarcity__title">⚠️ ATENÇÃO: acessos neste preço acabando</h2>
-      <p class="scarcity__sub">Quando esgotar, o preço volta para R$ 97,00 sem aviso prévio</p>
+      <h2 class="scarcity__title">⚠️ Poucos acessos restantes neste preço</h2>
+      <p class="scarcity__sub">Quando esgotar, o preço volta para R$ 97,00 — sem aviso prévio</p>
       <div class="progress-wrap">
         <div class="progress-label">
           <span>0 acessos</span>
-          <span>limite: 50</span>
+          <span>limite desta semana: 50</span>
         </div>
         <div class="progress-bar">
           <div class="progress-fill"></div>
@@ -862,52 +799,52 @@
     </div>
   </section>
 
-  <!-- ── Como funciona ── -->
+  <!-- ── COMO FUNCIONA ── -->
   <section class="how">
     <div class="container">
       <span class="section-eyebrow">❓ COMO FUNCIONA</span>
-      <h2 class="section-title" style="margin-top:16px;">Em menos de 5 minutos tudo na sua mão</h2>
+      <h2 class="section-title" style="margin-top:14px;">Do pagamento à atividade em <span>menos de 5 minutos</span></h2>
       <div class="how__steps">
         <div class="how-step">
           <div class="how-step__num">1</div>
           <div class="how-step__text">
-            <h3>Clique e pague</h3>
-            <p>PIX, cartão ou boleto. Pix e cartão têm confirmação imediata.</p>
+            <h3>Clique no botão e pague</h3>
+            <p>PIX ou cartão — confirmação imediata. Boleto compensa em até 72h úteis.</p>
           </div>
         </div>
         <div class="how-step">
           <div class="how-step__num">2</div>
           <div class="how-step__text">
-            <h3>Receba no e-mail</h3>
-            <p>O link de download chega automaticamente. Baixe no celular, tablet ou computador.</p>
+            <h3>Receba o PDF no e-mail</h3>
+            <p>O link de download chega automaticamente. Arquivos organizados por tema para facilitar a impressão.</p>
           </div>
         </div>
         <div class="how-step">
           <div class="how-step__num">3</div>
           <div class="how-step__text">
-            <h3>Imprima e comece</h3>
-            <p>Imprima quantas vezes quiser. Arquivos em PDF, organizados por módulos.</p>
+            <h3>Imprima e entregue para a criança</h3>
+            <p>Pode imprimir quantas vezes quiser. Cada folha é uma atividade completa e independente.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ── OFERTA / PREÇO ── -->
+  <!-- ── OFERTA ── -->
   <section class="offer" id="oferta">
     <div class="container">
-      <span class="offer__bf-label">🎉 OFERTA ESPECIAL DE FERIADO</span>
+      <span class="offer__eyebrow">🏖️ OFERTA ESPECIAL DE FÉRIAS</span>
       <h2 class="offer__title">Kids Maternal — 763 Atividades <span>em PDF</span></h2>
-      <p class="offer__sub">Garanta agora antes que o preço suba para R$ 97,00</p>
+      <p class="offer__sub">Garanta antes das férias acabarem — depois o preço volta para R$ 97,00</p>
 
       <div class="price-card">
         <span class="price-card__ribbon">⚡ MAIS VENDIDO · TODOS OS BÔNUS INCLUSOS</span>
         <div class="price-card__original">De R$ 97,00</div>
-        <span class="price-card__off">-82% OFERTA DE FERIADO</span>
+        <span class="price-card__off">🏖️ -82% OFERTA DE FÉRIAS</span>
         <div class="price-card__price"><sup>R$</sup>17<sup>,00</sup></div>
         <div class="price-card__installments">ou 3× de R$ 5,96 no cartão</div>
         <ul class="price-card__list">
-          <li><span class="ck">✅</span> Kids Maternal completo (763 atividades em PDF)</li>
+          <li><span class="ck">✅</span> Kids Maternal completo — 763 atividades em PDF</li>
           <li><span class="ck">✅</span> Mais de 1.000 páginas de apostilas bônus</li>
           <li><span class="ck">✅</span> Matemática Pré-escolar — 494 pág.</li>
           <li><span class="ck">✅</span> Jogos pedagógicos</li>
@@ -921,10 +858,10 @@
           <li><span class="ck">✅</span> Atividades com meios de transportes</li>
           <li><span class="ck">✅</span> Envio imediato por e-mail</li>
         </ul>
-        <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20garantir%20o%20Kids%20Maternal%20na%20oferta%20de%20feriado!" class="btn btn--green">
+        <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20garantir%20o%20Kids%20Maternal%20na%20oferta%20de%20f%C3%A9rias!" class="btn btn--green">
           🔒 GARANTIR R$ 17,00 AGORA →
         </a>
-        <p style="font-size:0.72rem;color:#555;margin-top:10px;">⏳ Preço sobe para R$ 97,00 quando o contador zerar</p>
+        <p style="font-size:0.72rem;color:#bbb;margin-top:10px;">⏳ Preço volta para R$ 97,00 quando o contador zerar</p>
       </div>
 
       <div class="offer__security">
@@ -936,26 +873,26 @@
     </div>
   </section>
 
-  <!-- ── Depoimentos ── -->
+  <!-- ── DEPOIMENTOS ── -->
   <section class="testimonials">
     <div class="container">
-      <span class="section-eyebrow">💬 DEPOIMENTOS</span>
-      <h2 class="section-title" style="margin-top:16px;">Quem comprou <span>aprovou</span></h2>
+      <span class="section-eyebrow">💬 QUEM JÁ USOU</span>
+      <h2 class="section-title" style="margin-top:14px;">Pais que aprovaram nas <span>férias</span></h2>
       <div class="tgrid">
         <div class="tcard">
           <div class="tcard__stars">★★★★★</div>
-          <p class="tcard__text">"Comprei na Black Friday e foi a melhor decisão. Minha filha de 3 anos usa todo dia — a evolução dela em 2 semanas me surpreendeu."</p>
+          <p class="tcard__text">"Comprei nas férias de julho e foi a melhor decisão. Minha filha de 3 anos ficava pedindo para fazer mais atividades todo dia. Salvou minhas férias!"</p>
           <div class="tcard__author">
             <div class="tcard__av">MS</div>
             <div>
               <div class="tcard__name">Mariana S.</div>
-              <div class="tcard__role">Mãe de aluna</div>
+              <div class="tcard__role">Mãe, São Paulo</div>
             </div>
           </div>
         </div>
         <div class="tcard">
           <div class="tcard__stars">★★★★★</div>
-          <p class="tcard__text">"Uso na minha turma da creche há meses. As crianças evoluíram muito. Nunca vi um material tão bem organizado por esse preço."</p>
+          <p class="tcard__text">"Uso na escolinha nas férias. As crianças chegam e já têm atividade nova esperando. O material é organizado, bonito e fácil de imprimir."</p>
           <div class="tcard__author">
             <div class="tcard__av">PL</div>
             <div>
@@ -966,12 +903,12 @@
         </div>
         <div class="tcard">
           <div class="tcard__stars">★★★★★</div>
-          <p class="tcard__text">"Paguei, recebi na hora e imprimi no mesmo dia. Meu filho não largou mais. Vale muito mais do que R$ 17,00."</p>
+          <p class="tcard__text">"Paguei às 21h, recebi na hora, imprimi no mesmo dia. No dia seguinte meu filho já estava colorindo e fazendo os labirintos. Muito bom pelo preço."</p>
           <div class="tcard__author">
             <div class="tcard__av">RC</div>
             <div>
               <div class="tcard__name">Roberto C.</div>
-              <div class="tcard__role">Pai</div>
+              <div class="tcard__role">Pai, Belo Horizonte</div>
             </div>
           </div>
         </div>
@@ -979,7 +916,7 @@
     </div>
   </section>
 
-  <!-- ── Garantia ── -->
+  <!-- ── GARANTIA ── -->
   <section class="guarantee">
     <div class="container">
       <div class="guarantee__box">
@@ -987,12 +924,12 @@
         <div>
           <h2 class="guarantee__title">Garantia incondicional de 7 dias</h2>
           <p class="guarantee__text">
-            Sem burocracia. Sem explicação. Se por qualquer motivo o material não atender você ou seu filho, devolvemos cada centavo — o risco fica 100% do nosso lado.
+            Se por qualquer motivo o material não funcionar para você ou seu filho, devolvemos tudo — sem perguntas, sem burocracia. O risco fica 100% do nosso lado.
           </p>
           <ul class="guarantee__list">
-            <li>✅ Material não faz sentido para sua criança? Reembolso total.</li>
-            <li>✅ Não atendeu sua necessidade? Reembolso total.</li>
-            <li>✅ Simples, rápido, sem pergunta obrigatória.</li>
+            <li>✅ Material não engajou a criança? Reembolso total.</li>
+            <li>✅ Não atendeu o que você esperava? Reembolso total.</li>
+            <li>✅ 7 dias, simples assim — sem formulário complicado.</li>
           </ul>
         </div>
       </div>
@@ -1002,45 +939,45 @@
   <!-- ── FAQ ── -->
   <section class="faq">
     <div class="container">
-      <span class="section-eyebrow">❓ DÚVIDAS FREQUENTES</span>
+      <span class="section-eyebrow">❓ DÚVIDAS</span>
       <div class="faq__list">
         <div class="faq-item">
           <button class="faq-item__q">Quanto tempo tenho para aproveitar esse preço?<span class="faq-item__arrow">▾</span></button>
-          <div class="faq-item__a">Apenas até o contador zerar. Esta é uma oferta de feriado — quando acabar, o preço volta para R$ 97,00 sem aviso. Não deixe para depois.</div>
+          <div class="faq-item__a">Apenas até o contador zerar. Esta é uma oferta exclusiva de férias — quando acabar, o preço volta para R$ 97,00 sem aviso.</div>
         </div>
         <div class="faq-item">
           <button class="faq-item__q">Como recebo o material?<span class="faq-item__arrow">▾</span></button>
-          <div class="faq-item__a">Após a confirmação do pagamento, o link de download é enviado automaticamente para o seu e-mail. O acesso é imediato via Pix ou cartão.</div>
+          <div class="faq-item__a">Após a confirmação do pagamento, o link de download é enviado para o seu e-mail automaticamente. Pix e cartão têm liberação imediata.</div>
         </div>
         <div class="faq-item">
-          <button class="faq-item__q">Quais são as formas de pagamento?<span class="faq-item__arrow">▾</span></button>
-          <div class="faq-item__a">PIX (imediato), Cartão de Crédito (imediato) ou Boleto Bancário (até 72h úteis para compensar).</div>
+          <button class="faq-item__q">Preciso de impressora?<span class="faq-item__arrow">▾</span></button>
+          <div class="faq-item__a">O material é otimizado para impressão — é assim que funciona melhor. Se não tiver impressora, pode usar em papelaria ou lojas de cópia perto de você.</div>
         </div>
         <div class="faq-item">
           <button class="faq-item__q">Posso imprimir mais de uma vez?<span class="faq-item__arrow">▾</span></button>
-          <div class="faq-item__a">Sim! Imprima quantas vezes quiser para uso pessoal ou em sala de aula. O arquivo fica salvo para sempre.</div>
+          <div class="faq-item__a">Sim! Imprima quantas vezes quiser para uso pessoal ou em sala de aula. O arquivo fica disponível para sempre.</div>
         </div>
         <div class="faq-item">
-          <button class="faq-item__q">Tem garantia mesmo?<span class="faq-item__arrow">▾</span></button>
-          <div class="faq-item__a">Sim, 7 dias de garantia incondicional. Se não gostar, devolvemos tudo — sem perguntas, sem burocracia.</div>
+          <button class="faq-item__q">Para qual faixa etária é indicado?<span class="faq-item__arrow">▾</span></button>
+          <div class="faq-item__a">O material foi desenvolvido para crianças de 2 a 4 anos, com atividades progressivas que acompanham o desenvolvimento nessa fase.</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ── Final CTA ── -->
+  <!-- ── FINAL CTA ── -->
   <section class="final-cta">
     <div class="container">
-      <h2 class="final-cta__title">Última chance: <span>R$ 17,00</span> só até o contador zerar</h2>
-      <p class="final-cta__sub">Mais de 100 mil famílias já usam esse material. Não deixe seu filho esperar por uma oferta de feriado que não volta.</p>
-      <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20garantir%20o%20Kids%20Maternal%20na%20oferta%20de%20feriado!" class="btn btn--fire">
-        🎉 QUERO GARANTIR POR R$ 17,00 →
+      <h2 class="final-cta__title">As férias estão passando — <span>aproveite agora</span></h2>
+      <p class="final-cta__sub">Mais de 100 mil famílias já usam esse material. Enquanto o contador estiver ativo, você garante por R$ 17,00.</p>
+      <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20garantir%20o%20Kids%20Maternal%20na%20oferta%20de%20f%C3%A9rias!" class="btn btn--orange">
+        🎨 GARANTIR MINHA OFERTA DE FÉRIAS →
       </a>
       <p class="btn__note" style="margin-top:10px;">🔒 Pagamento seguro · ⚡ Acesso imediato · 🛡️ Garantia 7 dias</p>
     </div>
   </section>
 
-  <!-- ── Footer ── -->
+  <!-- Footer -->
   <footer>
     <strong>© Lição Kids</strong> — Todos os direitos reservados.<br>
     Produto 100% digital · PDF não editável · Organizado por módulos<br><br>
@@ -1048,7 +985,7 @@
   </footer>
 
   <!-- Floating WA -->
-  <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20garantir%20o%20Kids%20Maternal%20na%20oferta%20de%20feriado!" class="wa-float" aria-label="WhatsApp">
+  <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20garantir%20o%20Kids%20Maternal%20na%20oferta%20de%20f%C3%A9rias!" class="wa-float" aria-label="WhatsApp">
     <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   </a>
 
@@ -1063,65 +1000,43 @@
       });
     });
 
-    // ── Countdown até meia-noite do dia atual ──
+    // ── Countdown até meia-noite ──
     (function () {
       function pad(n) { return String(n).padStart(2, '0'); }
-
       function getEndOfDay() {
         const now = new Date();
-        const end = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 23, 59, 59, 999);
-        return end.getTime();
+        return new Date(now.getFullYear(), now.getMonth(), now.getDate(), 23, 59, 59, 999).getTime();
       }
-
-      const KEY = 'bf_cd_end';
+      const KEY = 'ferias_cd_end';
       let end = sessionStorage.getItem(KEY);
-      if (!end) {
+      if (!end || parseInt(end) < Date.now()) {
         end = getEndOfDay();
         sessionStorage.setItem(KEY, end);
-      } else {
-        end = parseInt(end);
-        if (end < Date.now()) {
-          end = getEndOfDay();
-          sessionStorage.setItem(KEY, end);
-        }
-      }
+      } else { end = parseInt(end); }
 
       function tick() {
         const diff = Math.max(0, end - Date.now());
-        const h = Math.floor(diff / 3600000);
-        const m = Math.floor((diff % 3600000) / 60000);
-        const s = Math.floor((diff % 60000) / 1000);
-        document.getElementById('cd-h').textContent = pad(h);
-        document.getElementById('cd-m').textContent = pad(m);
-        document.getElementById('cd-s').textContent = pad(s);
+        document.getElementById('cd-h').textContent = pad(Math.floor(diff / 3600000));
+        document.getElementById('cd-m').textContent = pad(Math.floor((diff % 3600000) / 60000));
+        document.getElementById('cd-s').textContent = pad(Math.floor((diff % 60000) / 1000));
         setTimeout(tick, 500);
       }
       tick();
     })();
 
-    // ── Estoque decrescente falso (cria urgência) ──
+    // ── Estoque decrescente ──
     (function () {
-      const KEY = 'bf_stock';
-      let stock = sessionStorage.getItem(KEY);
-      if (!stock) {
-        stock = 37;
-        sessionStorage.setItem(KEY, stock);
-      } else {
-        stock = parseInt(stock);
+      const KEY = 'ferias_stock';
+      let stock = parseInt(sessionStorage.getItem(KEY) || '37');
+      sessionStorage.setItem(KEY, stock);
+      function update() {
+        document.getElementById('stock-num').textContent = stock;
+        document.getElementById('stock-num2').textContent = stock;
       }
-
-      // diminui 1 a cada ~45s para parecer real
+      update();
       setInterval(() => {
-        if (stock > 3) {
-          stock--;
-          sessionStorage.setItem(KEY, stock);
-          document.getElementById('stock-num').textContent = stock;
-          document.getElementById('stock-num2').textContent = stock;
-        }
+        if (stock > 4) { stock--; sessionStorage.setItem(KEY, stock); update(); }
       }, 45000);
-
-      document.getElementById('stock-num').textContent = stock;
-      document.getElementById('stock-num2').textContent = stock;
     })();
   </script>
 </body>
